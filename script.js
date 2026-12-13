@@ -15,6 +15,7 @@
       brandSub: 'Motihari • Bihar',
       navHome: 'Home',
       navCollection: 'Cake Menu',
+      navThemes: 'Photo & Themes',
       navWhy: 'Wholesale Promise',
       navCustom: 'Custom Order',
       navVisit: 'Visit Us',
@@ -166,6 +167,7 @@
       fSpec1: 'Birthday Cakes (बर्थ डे केक)',
       fSpec2: 'Marriage Anniversary Cakes',
       fSpec3: 'Chocolate Truffle & Black Forest',
+      fSpecTheme: 'Photo & Cartoon Theme Cakes',
       fSpec4: 'Chhatauni Colony • Station Road • Meena Bazar • Balua Tal',
       fColContact: 'Contact Mukesh Ji',
       fOwner: 'Owner: Mukesh Ji (मुकेश जी)',
@@ -175,7 +177,38 @@
       mobCall: 'Call Mukesh Ji',
       mobWa: 'WhatsApp Order',
       toastCopied: 'Order details copied! Send or call 8521166505.',
-      toastPreselected: 'Cake pre-filled! Customize your message & send on WhatsApp.'
+      toastPreselected: 'Cake pre-filled! Customize your message & send on WhatsApp.',
+      themesPageTitle: 'Photo & Theme Celebration Cakes',
+      thTab1: 'Kids Cartoon',
+      thTab2: 'Edible Photo Print',
+      thTab3: 'Sagai & Engagement',
+      thTab4: 'Anniversary Tiers',
+      thBadgeEggless: '100% Eggless Option',
+      thBadgeDelivery: 'Free Home Delivery',
+      thInquiryTitle: 'Direct Theme Inquiry',
+      thInquirySub: 'Send your celebration date and theme idea directly to Mukesh Ji on WhatsApp for a wholesale rate quote.',
+      thLblCategory: 'Selected Theme Category',
+      thLblWeight: 'Approximate Weight',
+      thLblDate: 'Event Date',
+      thLblArea: 'Delivery Area in Motihari',
+      thLblNote: 'Theme Idea / Name on Cake',
+      thBtnSendWa: 'Send Theme Inquiry on WhatsApp',
+      thBtnCopy: 'Copy Inquiry Summary',
+      thGalleryTitle: 'Explore All Four Theme Families',
+      thGallerySub: 'Click any medallion below to load it onto the stage, or send your own reference photo directly to Mukesh Ji on WhatsApp.',
+      thRange1: '1 Kg – 3 Kg',
+      thRange2: '1 Kg – 2.5 Kg',
+      thRange3: '2 Kg – 4 Kg+',
+      thRange4: '2 Kg – 5 Kg+',
+      thHowTitle: 'Custom Photo & Theme Process',
+      thGoBuilder: 'Open Custom Cake Builder',
+      thStep1Title: 'Share Your Photo or Idea',
+      thStep1Desc: 'Send your inquiry above, then drop your family photo or cartoon reference image in the WhatsApp chat with Mukesh Ji.',
+      thStep2Title: 'Confirm Wholesale Quote',
+      thStep2Desc: "Confirm flavour, 100% eggless sponge, and custom name writing at Shivani Cake World's direct wholesale rate.",
+      thStep3Title: 'Free Delivery in Motihari',
+      thStep3Desc: 'Your celebration cake is freshly frosted and delivered carefully to Chhatauni Colony or anywhere across Motihari at zero delivery fee.',
+      toastThemeCopied: 'Theme inquiry copied! Send or call Mukesh Ji on 8521166505.'
     },
     hi: {
       ribbon1: 'होलसेल रेट में खुदरा विक्रेता • सीधा थोक दाम पर',
@@ -185,6 +218,7 @@
       brandSub: 'मोतिहारी • बिहार',
       navHome: 'होम',
       navCollection: 'केक मेन्यू',
+      navThemes: 'फ़ोटो व थीम केक',
       navWhy: 'होलसेल रेट',
       navCustom: 'कस्टम ऑर्डर',
       navVisit: 'दुकान का पता',
@@ -336,6 +370,7 @@
       fSpec1: 'बर्थ डे केक (Birthday Cakes)',
       fSpec2: 'मैरेज एनिवर्सरी केक',
       fSpec3: 'चॉकलेट ट्रफल व ब्लैक फ़ॉरेस्ट',
+      fSpecTheme: 'फ़ोटो व कार्टून थीम केक',
       fSpec4: 'छतौनी कॉलोनी • स्टेशन रोड • मीना बाज़ार • बलुआ ताल',
       fColContact: 'मुकेश जी से संपर्क करें',
       fOwner: 'संचालक: मुकेश जी',
@@ -345,7 +380,38 @@
       mobCall: 'मुकेश जी को कॉल',
       mobWa: 'व्हाट्सएप ऑर्डर',
       toastCopied: 'ऑर्डर कॉपी हो गया! 8521166505 पर भेजें या कॉल करें।',
-      toastPreselected: 'केक चुन लिया गया! संदेश लिखें और व्हाट्सएप पर भेजें।'
+      toastPreselected: 'केक चुन लिया गया! संदेश लिखें और व्हाट्सएप पर भेजें।',
+      themesPageTitle: 'फ़ोटो व थीम सेलिब्रेशन केक',
+      thTab1: 'किड्स कार्टून',
+      thTab2: 'फ़ोटो प्रिंट केक',
+      thTab3: 'सगाई व इंगेजमेंट',
+      thTab4: 'एनिवर्सरी टियर केक',
+      thBadgeEggless: '100% एगलेस विकल्प',
+      thBadgeDelivery: 'फ्री होम डिलीवरी',
+      thInquiryTitle: 'सीधी थीम इंक्वायरी',
+      thInquirySub: 'सीधे मुकेश जी को अपनी तारीख और थीम की जानकारी भेजें और होलसेल रेट जानें।',
+      thLblCategory: 'चयनित थीम श्रेणी',
+      thLblWeight: 'अनुमानित वज़न',
+      thLblDate: 'कार्यक्रम की तारीख',
+      thLblArea: 'मोतिहारी में डिलीवरी क्षेत्र',
+      thLblNote: 'थीम आइडिया / केक पर नाम',
+      thBtnSendWa: 'व्हाट्सएप पर थीम इंक्वायरी भेजें',
+      thBtnCopy: 'इंक्वायरी विवरण कॉपी करें',
+      thGalleryTitle: 'चारों थीम कलेक्शन देखें',
+      thGallerySub: 'नीचे किसी भी मेडलियन पर क्लिक करें या अपनी पसंदीदा फ़ोटो सीधे मुकेश जी को व्हाट्सएप करें।',
+      thRange1: '1 किलो – 3 किलो',
+      thRange2: '1 किलो – 2.5 किलो',
+      thRange3: '2 किलो – 4 किलो+',
+      thRange4: '2 किलो – 5 किलो+',
+      thHowTitle: 'कस्टम फ़ोटो व थीम केक कैसे बुक करें',
+      thGoBuilder: 'कस्टम केक बिल्डर खोलें',
+      thStep1Title: 'फ़ोटो या आइडिया भेजें',
+      thStep1Desc: 'ऊपर से इंक्वायरी भेजें, फिर व्हाट्सएप चैट में अपनी परिवार की फ़ोटो या कार्टून डिज़ाइन शेयर करें।',
+      thStep2Title: 'होलसेल रेट कन्फर्म करें',
+      thStep2Desc: 'शिवानी केक वर्ल्ड के सीधे होलसेल दाम पर फ्लेवर, 100% एगलेस स्पंज और नाम लेखन पक्का करें।',
+      thStep3Title: 'मोतिहारी में फ्री डिलीवरी',
+      thStep3Desc: 'छतौनी कॉलोनी और पूरे मोतिहारी में बिना किसी अतिरिक्त डिलीवरी शुल्क के ताज़ा केक प्राप्त करें।',
+      toastThemeCopied: 'थीम इंक्वायरी कॉपी हो गई! 8521166505 पर भेजें या कॉल करें।'
     }
   };
 
@@ -610,6 +676,217 @@
         showToast(TRANSLATIONS[currentLang].toastCopied);
       }
     });
+  }
+
+  // Photo & Theme Cake Showcase (themes.html)
+  const themeStageImage = document.getElementById('themeStageImage');
+  if (themeStageImage) {
+    const THEME_DATA = {
+      cartoon: {
+        img: './assets/cake-birthday-fruit.jpg',
+        alt: 'Kids Cartoon Birthday Celebration Cake at Shivani Cake World Motihari',
+        defaultWeight: '1.5 Kg',
+        en: {
+          title: 'Kids Cartoon & Birthday Themes',
+          desc: "Colourful jungle, superhero, princess, and Chhota Bheem themed cream cakes frosted fresh for children's birthdays in Motihari — 100% eggless available at wholesale rates.",
+          weight: 'Ideal Weight: 1 Kg – 3 Kg'
+        },
+        hi: {
+          title: 'किड्स कार्टून व बर्थडे थीम केक',
+          desc: 'बच्चों के जन्मदिन के लिए जंगल, सुपरहीरो, प्रिंसेस और छोटा भीम थीम के ताज़ा क्रीम केक — मोतिहारी में 100% एगलेस और होलसेल रेट पर।',
+          weight: 'उपयुक्त वज़न: 1 किलो – 3 किलो'
+        }
+      },
+      photo: {
+        img: './assets/cake-strawberry-drip.jpg',
+        alt: 'Edible Photo Print Celebration Cake at Shivani Cake World Motihari',
+        defaultWeight: '1 Kg',
+        en: {
+          title: 'Edible Photo Print Cakes',
+          desc: 'Print your favourite family, birthday, or couple photograph cleanly on edible sugar sheet over fresh vanilla, pineapple, or chocolate sponge.',
+          weight: 'Ideal Weight: 1 Kg – 2.5 Kg'
+        },
+        hi: {
+          title: 'एडिबल फ़ोटो प्रिंट केक',
+          desc: 'वेनिला, पाइनएप्पल या चॉकलेट स्पंज के ऊपर खाने योग्य शुगर शीट पर अपनी परिवार या कपल की साफ़ फ़ोटो प्रिंट करवाएं।',
+          weight: 'उपयुक्त वज़न: 1 किलो – 2.5 किलो'
+        }
+      },
+      sagai: {
+        img: './assets/hero-cake.jpg',
+        alt: 'Sagai and Engagement Celebration Cake at Shivani Cake World Motihari',
+        defaultWeight: '2 Kg (Two-Tier)',
+        en: {
+          title: 'Sagai & Engagement Centerpiece Cakes',
+          desc: 'Two-tier floral, ring-ceremony, and chocolate-drip showstoppers customized with couple initials and wedding colours at direct wholesale rates.',
+          weight: 'Ideal Weight: 2 Kg – 4 Kg+'
+        },
+        hi: {
+          title: 'सगाई व इंगेजमेंट स्पेशल केक',
+          desc: 'रिंग सेरेमनी व सगाई के लिए कपल के नाम व थीम के अनुसार ख़ूबसूरत टू-टियर केक — सीधे होलसेल दाम में।',
+          weight: 'उपयुक्त वज़न: 2 किलो – 4 किलो+'
+        }
+      },
+      anniversary: {
+        img: './assets/cake-anniversary.jpg',
+        alt: 'Multi-Tier Marriage Anniversary Cake at Shivani Cake World Motihari',
+        defaultWeight: '2 Kg (Two-Tier)',
+        en: {
+          title: 'Multi-Tier Anniversary Cakes',
+          desc: 'Graceful rose-piped buttercream tiers with edible pearls and gold accents for first, silver, and golden marriage anniversaries in Motihari.',
+          weight: 'Ideal Weight: 2 Kg – 5 Kg+'
+        },
+        hi: {
+          title: 'मैरेज एनिवर्सरी मल्टी-टियर केक',
+          desc: 'शादी की सालगिरह के लिए बटरक्रीम गुलाब, पर्ल और गोल्ड एक्सेंट से सजा दो या तीन मंज़िला केक।',
+          weight: 'उपयुक्त वज़न: 2 किलो – 5 किलो+'
+        }
+      }
+    };
+
+    let activeThemeKey = 'cartoon';
+    const themeArchWrap = document.getElementById('themeArchWrap');
+    const themeStageTitle = document.getElementById('themeStageTitle');
+    const themeStageDesc = document.getElementById('themeStageDesc');
+    const themeStageWeight = document.getElementById('themeStageWeight');
+    const themeCategoryDisplay = document.getElementById('themeCategoryDisplay');
+    const themeWeightSelect = document.getElementById('themeWeightSelect');
+    const themeEventDate = document.getElementById('themeEventDate');
+    const themeAreaInput = document.getElementById('themeAreaInput');
+    const themeNoteInput = document.getElementById('themeNoteInput');
+    const themeTabButtons = document.querySelectorAll('.theme-tab-btn');
+    const themeMedallions = document.querySelectorAll('.theme-medallion-btn');
+    const sendThemeWaBtn = document.getElementById('sendThemeWaBtn');
+    const sendThemeWaCardBtn = document.getElementById('sendThemeWaCardBtn');
+    const themeLiveStatus = document.getElementById('themeLiveStatus');
+    const copyThemeBtn = document.getElementById('copyThemeBtn');
+
+    function syncThemeWaHref() {
+      const url = `https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(buildThemeInquiryText())}`;
+      if (sendThemeWaBtn) sendThemeWaBtn.setAttribute('href', url);
+      if (sendThemeWaCardBtn) sendThemeWaCardBtn.setAttribute('href', url);
+    }
+
+    function renderActiveTheme(syncWeight) {
+      const data = THEME_DATA[activeThemeKey] || THEME_DATA.cartoon;
+      const copy = data[currentLang] || data.en;
+
+      if (themeArchWrap) {
+        themeArchWrap.classList.add('is-swapping');
+        setTimeout(() => {
+          themeStageImage.src = data.img;
+          themeStageImage.alt = data.alt;
+          themeArchWrap.classList.remove('is-swapping');
+        }, 120);
+      } else {
+        themeStageImage.src = data.img;
+        themeStageImage.alt = data.alt;
+      }
+
+      if (themeStageTitle) themeStageTitle.textContent = copy.title;
+      if (themeStageDesc) themeStageDesc.textContent = copy.desc;
+      if (themeStageWeight) themeStageWeight.textContent = copy.weight;
+      if (themeCategoryDisplay) themeCategoryDisplay.value = activeThemeKey;
+      if (syncWeight && themeWeightSelect) themeWeightSelect.value = data.defaultWeight;
+
+      themeTabButtons.forEach((btn) => {
+        const isActive = btn.dataset.theme === activeThemeKey;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', String(isActive));
+      });
+
+      themeMedallions.forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.themeCard === activeThemeKey);
+      });
+
+      syncThemeWaHref();
+    }
+
+    themeTabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeThemeKey = btn.dataset.theme || 'cartoon';
+        renderActiveTheme(true);
+      });
+    });
+
+    themeMedallions.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeThemeKey = btn.dataset.themeCard || 'cartoon';
+        renderActiveTheme(true);
+        const stageEl = document.getElementById('themeStage');
+        if (stageEl) stageEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    if (themeCategoryDisplay) {
+      themeCategoryDisplay.addEventListener('change', () => {
+        activeThemeKey = themeCategoryDisplay.value || 'cartoon';
+        renderActiveTheme(true);
+      });
+    }
+
+    [themeWeightSelect, themeEventDate, themeAreaInput, themeNoteInput].forEach((el) => {
+      if (el) {
+        el.addEventListener('input', syncThemeWaHref);
+        el.addEventListener('change', syncThemeWaHref);
+      }
+    });
+
+    langButtons.forEach((btn) => {
+      btn.addEventListener('click', () => renderActiveTheme(false));
+    });
+
+    function buildThemeInquiryText() {
+      const data = THEME_DATA[activeThemeKey] || THEME_DATA.cartoon;
+      const weight = themeWeightSelect ? themeWeightSelect.value : '1.5 Kg';
+      const eventDate = themeEventDate && themeEventDate.value ? themeEventDate.value : 'Flexible / Discuss on WhatsApp';
+      const area = themeAreaInput && themeAreaInput.value.trim() ? themeAreaInput.value.trim() : 'Motihari';
+      const note = themeNoteInput && themeNoteInput.value.trim() ? themeNoteInput.value.trim() : 'Will share reference photo/details here';
+
+      return [
+        'Namaste Mukesh Ji (Shivani Cake World, Motihari)!',
+        'I would like a Wholesale Rate quote for a Custom Photo / Theme Cake:',
+        `• Theme Category: ${data.en.title}`,
+        `• Approximate Weight: ${weight}`,
+        `• Event Date: ${eventDate}`,
+        `• Delivery Area (Free Home Delivery): ${area}`,
+        `• Theme Idea / Name: ${note}`,
+        '• Eggless Preference: Please share options & price.'
+      ].join('\n');
+    }
+
+    function notifyWhatsAppLaunch() {
+      syncThemeWaHref();
+      if (themeLiveStatus) {
+        themeLiveStatus.textContent = currentLang === 'hi'
+          ? 'व्हाट्सएप इंक्वायरी तैयार है (मुकेश जी: 8521166505)'
+          : 'WhatsApp inquiry ready for Mukesh Ji (8521166505)';
+      }
+      showToast(currentLang === 'hi' ? 'व्हाट्सएप इंक्वायरी खुल रही है...' : 'Opening WhatsApp inquiry for Mukesh Ji...');
+    }
+
+    if (sendThemeWaBtn) sendThemeWaBtn.addEventListener('click', notifyWhatsAppLaunch);
+    if (sendThemeWaCardBtn) sendThemeWaCardBtn.addEventListener('click', notifyWhatsAppLaunch);
+
+    if (copyThemeBtn) {
+      copyThemeBtn.addEventListener('click', async () => {
+        const summary = buildThemeInquiryText();
+        try {
+          await navigator.clipboard.writeText(summary);
+          showToast(TRANSLATIONS[currentLang].toastThemeCopied);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = summary;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          showToast(TRANSLATIONS[currentLang].toastThemeCopied);
+        }
+      });
+    }
+
+    renderActiveTheme(false);
   }
 
   // Smooth Scroll Reveals

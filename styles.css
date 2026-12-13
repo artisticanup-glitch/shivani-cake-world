@@ -71,12 +71,34 @@ body {
   overflow-x: hidden;
 }
 
+::selection {
+  background: var(--burgundy);
+  color: var(--rose-champagne);
+}
+
+input,
+textarea,
+select {
+  caret-color: var(--burgundy);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
 p {
   text-wrap: pretty;
 }
 
 h1, h2, h3 {
   text-wrap: balance;
+}
+
+.tabular-nums,
+.medallion-rate,
+.helpline-num {
+  font-variant-numeric: tabular-nums;
 }
 
 img {
@@ -216,10 +238,10 @@ button, input, select, textarea {
 
 .nav-links a {
   display: inline-block;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 500;
-  color: rgba(255, 248, 246, 0.88);
-  padding: 7px 15px;
+  color: rgba(255, 248, 246, 0.9);
+  padding: 7px 13px;
   border-radius: 999px;
   white-space: nowrap;
   transition: background-color 0.22s ease, color 0.22s ease;
@@ -1201,6 +1223,11 @@ button, input, select, textarea {
   box-shadow: 0 0 0 3px var(--burgundy-soft);
 }
 
+.form-control::placeholder {
+  color: #5C464A;
+  opacity: 1;
+}
+
 .radio-pills {
   display: flex;
   flex-wrap: wrap;
@@ -1494,6 +1521,276 @@ button, input, select, textarea {
 }
 
 /* ==========================================================================
+   Photo & Theme Cake Showcase Page (themes.html — Celebration Album Stage)
+   ========================================================================== */
+.theme-hero-compact {
+  padding: 20px 0 0;
+}
+
+.theme-hero-compact .page-banner-body {
+  padding-bottom: 10px;
+}
+
+.theme-hero-compact .page-title {
+  font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+  margin-bottom: 6px;
+}
+
+.theme-hero-compact .hero-wave-svg {
+  height: 36px;
+}
+
+.theme-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding-bottom: 10px;
+}
+
+.theme-tab-btn {
+  border: 1px solid rgba(252, 230, 196, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFF9F2;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.theme-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.theme-tab-btn.active {
+  background: var(--gold-light);
+  color: var(--burgundy-deep);
+  border-color: var(--gold-light);
+  font-weight: 700;
+}
+
+.theme-stage-section {
+  padding: 20px 0 56px;
+  background: var(--bg-canvas);
+}
+
+.theme-stage-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.theme-visual-panel {
+  background: var(--bg-rose-milk);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.theme-arch-wrap {
+  position: relative;
+  width: 100%;
+  max-height: 290px;
+  aspect-ratio: 16 / 9.5;
+  border-radius: 160px 160px 22px 22px;
+  overflow: hidden;
+  border: 3px dashed rgba(212, 148, 42, 0.55);
+  background: var(--burgundy);
+}
+
+.theme-arch-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.theme-arch-wrap.is-swapping img {
+  opacity: 0.45;
+  transform: scale(1.03);
+}
+
+.theme-stage-copy h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.12;
+  margin-bottom: 6px;
+}
+
+.theme-stage-copy p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  margin-bottom: 12px;
+}
+
+.theme-spec-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.theme-spec-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  color: var(--emerald);
+}
+
+.theme-stage-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-live-status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--emerald);
+  min-height: 20px;
+}
+
+.theme-inquiry-card {
+  background: var(--burgundy-deep);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-lift);
+}
+
+.theme-inquiry-head {
+  border-bottom: 1px solid rgba(244, 207, 126, 0.25);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+.theme-inquiry-head h2 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--rose-champagne);
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.theme-inquiry-head p {
+  font-size: 0.84rem;
+  color: var(--ink-on-dark-muted);
+}
+
+.theme-form-stack {
+  display: grid;
+  gap: 11px;
+}
+
+.theme-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.theme-inquiry-card label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  margin-bottom: 5px;
+}
+
+.theme-inquiry-card .form-control {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: transparent;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+}
+
+.theme-medallion-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.theme-medallion-btn {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-rose-milk);
+  border: 1px solid var(--border-hairline);
+  cursor: pointer;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.theme-medallion-btn:hover,
+.theme-medallion-btn.active {
+  transform: translateY(-4px);
+  border-color: var(--burgundy);
+  box-shadow: var(--shadow-soft);
+}
+
+.theme-medallion-btn.active {
+  background: #FFFFFF;
+}
+
+.theme-medallion-btn h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-bottom: 4px;
+}
+
+.theme-steps-band {
+  background: var(--bg-rose-milk);
+  padding: 64px 0;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.theme-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.theme-step-item {
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+}
+
+.theme-step-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--burgundy);
+}
+
+.theme-step-head h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.theme-step-item p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
    Proper Multi-Column Desi Footer & Mobile Sticky Bar
    ========================================================================== */
 .site-footer {
@@ -1711,14 +2008,17 @@ button, input, select, textarea {
   }
 
   .pillar-grid,
-  .footer-grid {
+  .footer-grid,
+  .theme-medallion-strip {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .story-grid,
   .builder-layout,
   .visit-grid,
-  .info-split-grid {
+  .info-split-grid,
+  .theme-stage-grid,
+  .theme-steps-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1727,7 +2027,7 @@ button, input, select, textarea {
   }
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1060px) {
   .nav-links,
   .nav-actions .btn-call-desktop {
     display: none;
@@ -1770,8 +2070,60 @@ button, input, select, textarea {
 }
 
 @media (max-width: 768px) {
+  .top-ribbon {
+    font-size: 0.74rem;
+    padding: 6px 12px;
+    gap: 6px;
+  }
+
+  .top-ribbon .ribbon-dot,
+  .top-ribbon a {
+    display: none;
+  }
+
   .section {
     padding: 58px 0;
+  }
+
+  .theme-hero-compact {
+    padding: 12px 0 0;
+  }
+
+  .theme-hero-compact .page-title {
+    font-size: 1.65rem;
+  }
+
+  .theme-tabs-bar {
+    gap: 6px;
+    margin-top: 8px;
+    padding-bottom: 6px;
+  }
+
+  .theme-tab-btn {
+    padding: 6px 11px;
+    font-size: 0.76rem;
+  }
+
+  .theme-stage-section {
+    padding: 14px 0 44px;
+  }
+
+  .theme-visual-panel {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .theme-arch-wrap {
+    max-height: 155px;
+  }
+
+  .theme-stage-copy h2 {
+    font-size: 1.45rem;
+  }
+
+  .theme-stage-copy p {
+    font-size: 0.86rem;
+    margin-bottom: 10px;
   }
 
   .medallion-grid {
@@ -1784,7 +2136,9 @@ button, input, select, textarea {
   .footer-grid,
   .form-grid,
   .pastel-tiles-grid,
-  .craft-bridge {
+  .craft-bridge,
+  .theme-form-row,
+  .theme-medallion-strip {
     grid-template-columns: 1fr;
   }
 
@@ -1835,7 +2189,7 @@ button, input, select, textarea {
   }
 }
 
-@media (min-width: 981px) {
+@media (min-width: 1061px) {
   .nav-drawer {
     display: none !important;
   }

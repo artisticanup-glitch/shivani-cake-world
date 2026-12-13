@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T20:19:00Z",
+  "title": "Design System: Shivani Cake World",
+  "extensions": {
+    "colorMeta": {
+      "sindoor-maroon": {
+        "role": "primary",
+        "displayName": "Sindoor Maroon",
+        "canonical": "oklch(34.3% 0.122 18.9)",
+        "tonalRamp": [
+          "oklch(15% 0.055 18.9)",
+          "oklch(26% 0.088 18.9)",
+          "oklch(38% 0.112 18.9)",
+          "oklch(50% 0.122 18.9)",
+          "oklch(62% 0.116 18.9)",
+          "oklch(74% 0.095 18.9)",
+          "oklch(85% 0.064 18.9)",
+          "oklch(95% 0.031 18.9)"
+        ]
+      },
+      "velvet-oxblood": {
+        "role": "primary",
+        "displayName": "Velvet Oxblood",
+        "canonical": "oklch(25.5% 0.089 17.6)",
+        "tonalRamp": [
+          "oklch(15% 0.040 17.6)",
+          "oklch(26% 0.064 17.6)",
+          "oklch(38% 0.082 17.6)",
+          "oklch(50% 0.089 17.6)",
+          "oklch(62% 0.084 17.6)",
+          "oklch(74% 0.069 17.6)",
+          "oklch(85% 0.046 17.6)",
+          "oklch(95% 0.022 17.6)"
+        ]
+      },
+      "marigold-gold": {
+        "role": "secondary",
+        "displayName": "Marigold Gold",
+        "canonical": "oklch(71.3% 0.137 74.7)",
+        "tonalRamp": [
+          "oklch(15% 0.062 74.7)",
+          "oklch(26% 0.099 74.7)",
+          "oklch(38% 0.126 74.7)",
+          "oklch(50% 0.137 74.7)",
+          "oklch(62% 0.130 74.7)",
+          "oklch(74% 0.107 74.7)",
+          "oklch(85% 0.071 74.7)",
+          "oklch(95% 0.034 74.7)"
+        ]
+      },
+      "gilt-cream": {
+        "role": "secondary",
+        "displayName": "Gilt Cream",
+        "canonical": "oklch(86.9% 0.108 85.7)",
+        "tonalRamp": [
+          "oklch(15% 0.049 85.7)",
+          "oklch(26% 0.078 85.7)",
+          "oklch(38% 0.100 85.7)",
+          "oklch(50% 0.108 85.7)",
+          "oklch(62% 0.103 85.7)",
+          "oklch(74% 0.084 85.7)",
+          "oklch(85% 0.056 85.7)",
+          "oklch(95% 0.027 85.7)"
+        ]
+      },
+      "paan-emerald": {
+        "role": "secondary",
+        "displayName": "Paan Emerald",
+        "canonical": "oklch(39.3% 0.074 164.2)",
+        "tonalRamp": [
+          "oklch(15% 0.033 164.2)",
+          "oklch(26% 0.053 164.2)",
+          "oklch(38% 0.068 164.2)",
+          "oklch(50% 0.074 164.2)",
+          "oklch(62% 0.070 164.2)",
+          "oklch(74% 0.058 164.2)",
+          "oklch(85% 0.039 164.2)",
+          "oklch(95% 0.019 164.2)"
+        ]
+      },
+      "deep-emerald": {
+        "role": "secondary",
+        "displayName": "Deep Emerald",
+        "canonical": "oklch(32.0% 0.059 164.8)",
+        "tonalRamp": [
+          "oklch(15% 0.026 164.8)",
+          "oklch(26% 0.042 164.8)",
+          "oklch(38% 0.054 164.8)",
+          "oklch(50% 0.059 164.8)",
+          "oklch(62% 0.056 164.8)",
+          "oklch(74% 0.046 164.8)",
+          "oklch(85% 0.031 164.8)",
+          "oklch(95% 0.015 164.8)"
+        ]
+      },
+      "spiced-cinnamon": {
+        "role": "tertiary",
+        "displayName": "Spiced Cinnamon",
+        "canonical": "oklch(49.0% 0.138 41.4)",
+        "tonalRamp": [
+          "oklch(15% 0.062 41.4)",
+          "oklch(26% 0.100 41.4)",
+          "oklch(38% 0.127 41.4)",
+          "oklch(50% 0.138 41.4)",
+          "oklch(62% 0.131 41.4)",
+          "oklch(74% 0.108 41.4)",
+          "oklch(85% 0.072 41.4)",
+          "oklch(95% 0.035 41.4)"
+        ]
+      },
+      "alabaster-cream": {
+        "role": "neutral",
+        "displayName": "Alabaster Cream",
+        "canonical": "oklch(99.5% 0.003 67.8)",
+        "tonalRamp": [
+          "oklch(15% 0.000 67.8)",
+          "oklch(26% 0.000 67.8)",
+          "oklch(38% 0.000 67.8)",
+          "oklch(50% 0.000 67.8)",
+          "oklch(62% 0.000 67.8)",
+          "oklch(74% 0.000 67.8)",
+          "oklch(85% 0.000 67.8)",
+          "oklch(95% 0.000 67.8)"
+        ]
+      },
+      "rose-milk": {
+        "role": "neutral",
+        "displayName": "Rose Milk",
+        "canonical": "oklch(97.7% 0.011 63.4)",
+        "tonalRamp": [
+          "oklch(15% 0.005 63.4)",
+          "oklch(26% 0.008 63.4)",
+          "oklch(38% 0.010 63.4)",
+          "oklch(50% 0.011 63.4)",
+          "oklch(62% 0.010 63.4)",
+          "oklch(74% 0.009 63.4)",
+          "oklch(85% 0.006 63.4)",
+          "oklch(95% 0.003 63.4)"
+        ]
+      },
+      "icing-white": {
+        "role": "neutral",
+        "displayName": "Icing White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(38% 0.000 89.9)",
+          "oklch(50% 0.000 89.9)",
+          "oklch(62% 0.000 89.9)",
+          "oklch(74% 0.000 89.9)",
+          "oklch(85% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "champagne-malai": {
+        "role": "neutral",
+        "displayName": "Champagne Malai",
+        "canonical": "oklch(93.4% 0.051 78.7)",
+        "tonalRamp": [
+          "oklch(15% 0.023 78.7)",
+          "oklch(26% 0.036 78.7)",
+          "oklch(38% 0.047 78.7)",
+          "oklch(50% 0.051 78.7)",
+          "oklch(62% 0.048 78.7)",
+          "oklch(74% 0.039 78.7)",
+          "oklch(85% 0.026 78.7)",
+          "oklch(95% 0.013 78.7)"
+        ]
+      },
+      "cacao-ink": {
+        "role": "neutral",
+        "displayName": "Roasted Cacao Ink",
+        "canonical": "oklch(20.9% 0.039 9.9)",
+        "tonalRamp": [
+          "oklch(15% 0.017 9.9)",
+          "oklch(26% 0.028 9.9)",
+          "oklch(38% 0.036 9.9)",
+          "oklch(50% 0.039 9.9)",
+          "oklch(62% 0.037 9.9)",
+          "oklch(74% 0.030 9.9)",
+          "oklch(85% 0.020 9.9)",
+          "oklch(95% 0.010 9.9)"
+        ]
+      },
+      "clove-ink": {
+        "role": "neutral",
+        "displayName": "Spiced Clove Ink",
+        "canonical": "oklch(38.8% 0.043 8.3)",
+        "tonalRamp": [
+          "oklch(15% 0.019 8.3)",
+          "oklch(26% 0.031 8.3)",
+          "oklch(38% 0.040 8.3)",
+          "oklch(50% 0.043 8.3)",
+          "oklch(62% 0.041 8.3)",
+          "oklch(74% 0.034 8.3)",
+          "oklch(85% 0.022 8.3)",
+          "oklch(95% 0.011 8.3)"
+        ]
+      },
+      "fig-muted": {
+        "role": "neutral",
+        "displayName": "Muted Fig Ink",
+        "canonical": "oklch(50.2% 0.039 7.0)",
+        "tonalRamp": [
+          "oklch(15% 0.017 7.0)",
+          "oklch(26% 0.028 7.0)",
+          "oklch(38% 0.036 7.0)",
+          "oklch(50% 0.039 7.0)",
+          "oklch(62% 0.037 7.0)",
+          "oklch(74% 0.030 7.0)",
+          "oklch(85% 0.020 7.0)",
+          "oklch(95% 0.010 7.0)"
+        ]
+      },
+      "warm-ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "canonical": "oklch(98.5% 0.011 71.9)",
+        "tonalRamp": [
+          "oklch(15% 0.005 71.9)",
+          "oklch(26% 0.008 71.9)",
+          "oklch(38% 0.010 71.9)",
+          "oklch(50% 0.011 71.9)",
+          "oklch(62% 0.011 71.9)",
+          "oklch(74% 0.009 71.9)",
+          "oklch(85% 0.006 71.9)",
+          "oklch(95% 0.003 71.9)"
+        ]
+      },
+      "sandalwood-muted": {
+        "role": "neutral",
+        "displayName": "Soft Sandalwood",
+        "canonical": "oklch(89.6% 0.032 56.6)",
+        "tonalRamp": [
+          "oklch(15% 0.014 56.6)",
+          "oklch(26% 0.023 56.6)",
+          "oklch(38% 0.029 56.6)",
+          "oklch(50% 0.032 56.6)",
+          "oklch(62% 0.030 56.6)",
+          "oklch(74% 0.025 56.6)",
+          "oklch(85% 0.017 56.6)",
+          "oklch(95% 0.008 56.6)"
+        ]
+      },
+      "tint-cocoa": {
+        "role": "tertiary",
+        "displayName": "Cocoa Wash",
+        "canonical": "oklch(95.6% 0.010 58.2)",
+        "tonalRamp": [
+          "oklch(15% 0.005 58.2)",
+          "oklch(26% 0.007 58.2)",
+          "oklch(38% 0.009 58.2)",
+          "oklch(50% 0.010 58.2)",
+          "oklch(62% 0.010 58.2)",
+          "oklch(74% 0.008 58.2)",
+          "oklch(85% 0.005 58.2)",
+          "oklch(95% 0.003 58.2)"
+        ]
+      },
+      "tint-berry": {
+        "role": "tertiary",
+        "displayName": "Berry Blush",
+        "canonical": "oklch(96.6% 0.014 6.7)",
+        "tonalRamp": [
+          "oklch(15% 0.006 6.7)",
+          "oklch(26% 0.010 6.7)",
+          "oklch(38% 0.013 6.7)",
+          "oklch(50% 0.014 6.7)",
+          "oklch(62% 0.014 6.7)",
+          "oklch(74% 0.011 6.7)",
+          "oklch(85% 0.007 6.7)",
+          "oklch(95% 0.004 6.7)"
+        ]
+      },
+      "tint-rose": {
+        "role": "tertiary",
+        "displayName": "Rose Petals",
+        "canonical": "oklch(96.6% 0.010 354.9)",
+        "tonalRamp": [
+          "oklch(15% 0.005 354.9)",
+          "oklch(26% 0.007 354.9)",
+          "oklch(38% 0.010 354.9)",
+          "oklch(50% 0.010 354.9)",
+          "oklch(62% 0.010 354.9)",
+          "oklch(74% 0.008 354.9)",
+          "oklch(85% 0.005 354.9)",
+          "oklch(95% 0.003 354.9)"
+        ]
+      },
+      "tint-mango": {
+        "role": "tertiary",
+        "displayName": "Mango Cream",
+        "canonical": "oklch(97.1% 0.021 76.5)",
+        "tonalRamp": [
+          "oklch(15% 0.010 76.5)",
+          "oklch(26% 0.015 76.5)",
+          "oklch(38% 0.020 76.5)",
+          "oklch(50% 0.021 76.5)",
+          "oklch(62% 0.020 76.5)",
+          "oklch(74% 0.017 76.5)",
+          "oklch(85% 0.011 76.5)",
+          "oklch(95% 0.005 76.5)"
+        ]
+      },
+      "tint-mint": {
+        "role": "tertiary",
+        "displayName": "Mint Leaf",
+        "canonical": "oklch(95.9% 0.016 166.7)",
+        "tonalRamp": [
+          "oklch(15% 0.007 166.7)",
+          "oklch(26% 0.011 166.7)",
+          "oklch(38% 0.015 166.7)",
+          "oklch(50% 0.016 166.7)",
+          "oklch(62% 0.015 166.7)",
+          "oklch(74% 0.012 166.7)",
+          "oklch(85% 0.008 166.7)",
+          "oklch(95% 0.004 166.7)"
+        ]
+      },
+      "tint-lilac": {
+        "role": "tertiary",
+        "displayName": "Lilac Mist",
+        "canonical": "oklch(95.9% 0.016 306.4)",
+        "tonalRamp": [
+          "oklch(15% 0.007 306.4)",
+          "oklch(26% 0.011 306.4)",
+          "oklch(38% 0.014 306.4)",
+          "oklch(50% 0.016 306.4)",
+          "oklch(62% 0.015 306.4)",
+          "oklch(74% 0.012 306.4)",
+          "oklch(85% 0.008 306.4)",
+          "oklch(95% 0.004 306.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Couture Display",
+        "purpose": "Hero centerpiece headlines (.couture-title) in Playfair Display 800 with Noto Sans Devanagari parity."
+      },
+      "headline": {
+        "displayName": "Section & Banner Headline",
+        "purpose": "Section headers, story headlines, and inner page banner titles."
+      },
+      "title": {
+        "displayName": "Card & Stage Title",
+        "purpose": "Cake menu titles, medallion titles, inquiry headers, and occasion plate headings."
+      },
+      "body": {
+        "displayName": "Editorial & Form Body",
+        "purpose": "Bilingual story prose, cake descriptions, and input values."
+      },
+      "label": {
+        "displayName": "Metadata & Kicker Label",
+        "purpose": "Category kickers, uppercase brand subtitles, badges, and contact row headings."
+      }
+    },
+    "shadows": [
+      {
+        "name": "soft-surface",
+        "value": "0 14px 32px -14px rgba(38, 16, 21, 0.14)",
+        "purpose": "Resting elevation for craft bridge strip, builder form card, overlapping plate cards, and medallion hover."
+      },
+      {
+        "name": "lifted-focus",
+        "value": "0 24px 48px -18px rgba(38, 16, 21, 0.22)",
+        "purpose": "Sticky dark inquiry/order summary panels, emerald CTA banners, map showcase cards, toast alerts, and hovered cake cards."
+      },
+      {
+        "name": "hero-stage",
+        "value": "0 28px 60px rgba(24, 4, 10, 0.45)",
+        "purpose": "Deep atmospheric anchor beneath the framed centerpiece hero cake photograph."
+      },
+      {
+        "name": "button-lift",
+        "value": "0 8px 20px -8px rgba(38, 16, 21, 0.35)",
+        "purpose": "Resting lift beneath solid Sindoor Maroon and Paan Emerald pill action buttons."
+      },
+      {
+        "name": "active-pill",
+        "value": "0 6px 16px -4px rgba(38, 16, 21, 0.24)",
+        "purpose": "Resting drop shadow on active category filter pills."
+      },
+      {
+        "name": "sticky-header",
+        "value": "0 10px 28px rgba(38, 16, 21, 0.25)",
+        "purpose": "Scrolled elevation applied beneath the frosted burgundy top navigation bar."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-patisserie",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Decelerated luxury curve for card lifts, stage image swaps, zoom-ins, and scroll reveals."
+      },
+      {
+        "name": "duration-quick",
+        "value": "0.22s",
+        "purpose": "Fast state feedback on buttons, filter pills, nav links, and form focus borders."
+      },
+      {
+        "name": "duration-card",
+        "value": "0.35s",
+        "purpose": "Smooth elevation lift on menu cards and theme stage image cross-fades (0.32s)."
+      },
+      {
+        "name": "duration-reveal",
+        "value": "0.6s",
+        "purpose": "Scroll-triggered section reveal and medallion hover scale."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "480px",
+        "purpose": "Tightens container gutters to 16px and scales brand emblem/title for narrow phones."
+      },
+      {
+        "name": "sm",
+        "value": "768px",
+        "purpose": "Collapses multi-column grids to single column (2-col medallions), reveals mobile sticky Call/WhatsApp bar."
+      },
+      {
+        "name": "md",
+        "value": "1024px",
+        "purpose": "Switches 3-column cake grid to 2 columns, 4-column grids to 2 columns, and unsticks side inquiry cards."
+      },
+      {
+        "name": "nav",
+        "value": "1060px",
+        "purpose": "Hides desktop pill navigation capsule and activates hamburger drawer toggle."
+      },
+      {
+        "name": "lg",
+        "value": "1140px",
+        "purpose": "Steps 6-column medallion strip to 3 columns and 4-column craft bridge to 2 columns."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Sindoor Maroon pill CTA used for cake ordering and wholesale story links.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><span>Customize &amp; Order Cake</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; border: 1px solid transparent; background: var(--burgundy, #6A101E); color: #FFFFFF; font-family: var(--font-sans, 'DM Sans', 'Noto Sans Devanagari', sans-serif); font-size: 0.9rem; font-weight: 600; box-shadow: 0 8px 20px -8px rgba(38, 16, 21, 0.35); cursor: pointer; transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease; } .ds-btn-primary:hover { background: var(--burgundy-deep, #440812); transform: translateY(-2px); } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Champagne Rose Button",
+      "kind": "button",
+      "refersTo": "button-rose",
+      "description": "High-contrast warm Champagne Malai pill CTA for dark burgundy headers, hero banners, and direct phone calls.",
+      "html": "<a href=\"tel:+918521166505\" class=\"ds-btn-rose\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"/></svg><span>Call Mukesh Ji: 8521166505</span></a>",
+      "css": ".ds-btn-rose { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; border: 1px solid transparent; background: var(--rose-champagne, #FCE6C4); color: var(--burgundy-deep, #440812); font-family: var(--font-sans, 'DM Sans', 'Noto Sans Devanagari', sans-serif); font-size: 0.9rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform 0.22s ease, background-color 0.22s ease; } .ds-btn-rose:hover { background: #FFFFFF; transform: translateY(-2px); } .ds-btn-rose:active { transform: scale(0.98); } .ds-btn-rose:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Emerald WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-emerald",
+      "description": "Conversion-dedicated Paan Emerald pill CTA used exclusively for sending pre-filled WhatsApp inquiries.",
+      "html": "<button type=\"button\" class=\"ds-btn-emerald\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/></svg><span>Send Theme Inquiry on WhatsApp</span></button>",
+      "css": ".ds-btn-emerald { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; border: 1px solid transparent; background: var(--emerald, #13523B); color: #FFFFFF; font-family: var(--font-sans, 'DM Sans', 'Noto Sans Devanagari', sans-serif); font-size: 0.9rem; font-weight: 600; box-shadow: 0 8px 20px -8px rgba(38, 16, 21, 0.3); cursor: pointer; transition: transform 0.22s ease, background-color 0.22s ease; } .ds-btn-emerald:hover { background: var(--emerald-deep, #0D3C2B); transform: translateY(-2px); } .ds-btn-emerald:active { transform: scale(0.98); } .ds-btn-emerald:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Category Filter Pills",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Pill filter toggles for switching cake categories across Menu and Theme views.",
+      "html": "<div class=\"ds-filter-bar\" role=\"tablist\" aria-label=\"Cake categories\"><button type=\"button\" class=\"ds-filter-pill is-active\" role=\"tab\" aria-selected=\"true\">All Cakes</button><button type=\"button\" class=\"ds-filter-pill\" role=\"tab\" aria-selected=\"false\">Birthday</button><button type=\"button\" class=\"ds-filter-pill\" role=\"tab\" aria-selected=\"false\">Anniversary</button><button type=\"button\" class=\"ds-filter-pill\" role=\"tab\" aria-selected=\"false\">100% Eggless</button></div>",
+      "css": ".ds-filter-bar { display: flex; flex-wrap: wrap; gap: 10px; } .ds-filter-pill { border: 1px solid rgba(38, 16, 21, 0.1); background: #FFFFFF; color: var(--ink-secondary, #593B40); padding: 9px 18px; border-radius: 999px; font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: all 0.22s ease; } .ds-filter-pill:hover { border-color: var(--burgundy, #6A101E); color: var(--burgundy, #6A101E); } .ds-filter-pill.is-active { background: var(--burgundy, #6A101E); color: #FFFFFF; border-color: var(--burgundy, #6A101E); box-shadow: 0 6px 16px -4px rgba(38, 16, 21, 0.24); } .ds-filter-pill:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Custom Order Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Rounded 10px form input with warm cacao border, maroon caret, and subtle burgundy focus halo.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-area-input\">Delivery Area in Motihari</label><input id=\"ds-area-input\" type=\"text\" class=\"ds-input\" placeholder=\"e.g., Chhatauni Colony, Station Road, Balua Tal\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 7px; max-width: 380px; } .ds-field-label { font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.83rem; font-weight: 700; color: var(--ink-primary, #271014); letter-spacing: 0.02em; } .ds-input { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(38, 16, 21, 0.2); background: #FFFFFF; color: var(--ink-primary, #271014); caret-color: var(--burgundy, #6A101E); font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.92rem; transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-input::placeholder { color: #5C464A; opacity: 1; } .ds-input:hover { border-color: rgba(106, 16, 30, 0.45); } .ds-input:focus { outline: none; border-color: var(--burgundy, #6A101E); box-shadow: 0 0 0 3px rgba(106, 16, 30, 0.08); } .ds-input:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 2px; }"
+    },
+    {
+      "name": "Cake Menu Card",
+      "kind": "card",
+      "refersTo": "card-cake",
+      "description": "Flavor-tinted celebration cake card with pure-veg emblem, weight selector chips, and Wholesale Rate quote footer.",
+      "html": "<article class=\"ds-cake-card\"><div class=\"ds-cake-media\"><span class=\"ds-cake-badge\">Bestseller</span><span class=\"ds-veg-mark\" aria-label=\"100% Pure Veg Eggless Available\"></span><svg width=\"68\" height=\"68\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#FCE6C4\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8\"/><path d=\"M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1\"/><path d=\"M2 21h20\"/><path d=\"M7 8v3\"/><path d=\"M12 8v3\"/><path d=\"M17 8v3\"/><path d=\"M7 4h.01\"/><path d=\"M12 4h.01\"/><path d=\"M17 4h.01\"/></svg></div><div class=\"ds-cake-body\"><span class=\"ds-cake-cat\">Celebration Classic</span><h3 class=\"ds-cake-title\">Blush Rose Anniversary</h3><p class=\"ds-cake-desc\">Two-tier floral buttercream sponge crafted fresh for Motihari marriage anniversaries.</p><div class=\"ds-weight-row\"><button type=\"button\" class=\"ds-weight-chip\">1 Kg</button><button type=\"button\" class=\"ds-weight-chip is-active\">2 Kg</button><button type=\"button\" class=\"ds-weight-chip\">3 Kg+</button></div><div class=\"ds-cake-footer\"><div class=\"ds-wholesale-tag\">Wholesale Rate<span>Free Home Delivery</span></div><button type=\"button\" class=\"ds-card-cta\">Order</button></div></div></article>",
+      "css": ".ds-cake-card { max-width: 340px; background: var(--tint-berry, #FDF0F2); border: 1px solid rgba(38, 16, 21, 0.1); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease; } .ds-cake-card:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -18px rgba(38, 16, 21, 0.22); } .ds-cake-media { position: relative; height: 190px; background: radial-gradient(circle at 50% 35%, #7C1525 0%, #440812 100%); display: grid; place-items: center; } .ds-cake-badge { position: absolute; top: 14px; left: 14px; background: rgba(255, 255, 255, 0.95); color: var(--ink-primary, #271014); font-family: var(--font-sans, 'DM Sans', sans-serif); font-size: 0.73rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; border: 1px solid rgba(38, 16, 21, 0.1); } .ds-veg-mark { position: absolute; top: 14px; right: 14px; width: 24px; height: 24px; background: #FFFFFF; border: 1.5px solid #16803C; border-radius: 5px; display: grid; place-items: center; } .ds-veg-mark::after { content: \"\"; width: 10px; height: 10px; border-radius: 50%; background: #16803C; } .ds-cake-body { padding: 22px; display: flex; flex-direction: column; flex: 1; font-family: var(--font-sans, 'DM Sans', sans-serif); } .ds-cake-cat { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald, #13523B); margin-bottom: 4px; } .ds-cake-title { font-family: var(--font-display, 'Playfair Display', serif); font-size: 1.52rem; font-weight: 700; line-height: 1.15; margin: 0 0 8px; color: var(--ink-primary, #271014); } .ds-cake-desc { font-size: 0.89rem; color: var(--ink-secondary, #593B40); line-height: 1.55; margin: 0 0 16px; } .ds-weight-row { display: flex; gap: 6px; margin-bottom: 16px; } .ds-weight-chip { flex: 1; padding: 6px 4px; font-size: 0.76rem; font-weight: 600; border-radius: 8px; border: 1px solid rgba(38, 16, 21, 0.1); background: #FFFFFF; color: var(--ink-secondary, #593B40); cursor: pointer; font-variant-numeric: tabular-nums; transition: all 0.2s ease; } .ds-weight-chip:hover { border-color: var(--burgundy, #6A101E); color: var(--burgundy, #6A101E); } .ds-weight-chip.is-active { background: var(--burgundy, #6A101E); color: #FFFFFF; border-color: var(--burgundy, #6A101E); } .ds-weight-chip:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 2px; } .ds-cake-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 14px; border-top: 1px solid rgba(38, 16, 21, 0.1); } .ds-wholesale-tag { font-size: 0.78rem; font-weight: 700; color: var(--burgundy, #6A101E); line-height: 1.25; } .ds-wholesale-tag span { display: block; font-size: 0.72rem; font-weight: 500; color: var(--ink-muted, #785B60); } .ds-card-cta { padding: 8px 15px; border-radius: 999px; border: none; background: var(--burgundy, #6A101E); color: #FFFFFF; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease, transform 0.2s ease; } .ds-card-cta:hover { background: var(--burgundy-deep, #440812); transform: translateY(-2px); } .ds-card-cta:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Frosted Pill Navigation Capsule",
+      "kind": "nav",
+      "description": "Sticky frosted velvet burgundy bar housing the SC medallion mark, translucent pill link capsule, EN|हिं toggle, and call CTA.",
+      "html": "<header class=\"ds-header\"><div class=\"ds-brand\"><span class=\"ds-emblem\">SC</span><span class=\"ds-brand-copy\"><strong>Shivani Cake World</strong><small>Motihari &bull; Bihar</small></span></div><nav class=\"ds-nav-capsule\" aria-label=\"Primary\"><a href=\"#home\" class=\"is-active\">Home</a><a href=\"#menu\">Cake Menu</a><a href=\"#themes\">Photo &amp; Themes</a><a href=\"#order\">Custom Order</a></nav><div class=\"ds-nav-actions\"><div class=\"ds-lang-switch\"><button type=\"button\" class=\"ds-lang-btn is-active\">EN</button><button type=\"button\" class=\"ds-lang-btn\">हिं</button></div><a href=\"tel:+918521166505\" class=\"ds-nav-call\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"/></svg><span>8521166505</span></a></div></header>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 20px; background: rgba(86, 19, 36, 0.94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; font-family: var(--font-sans, 'DM Sans', 'Noto Sans Devanagari', sans-serif); } .ds-brand { display: flex; align-items: center; gap: 10px; } .ds-emblem { width: 38px; height: 38px; border-radius: 50%; background: var(--rose-champagne, #FCE6C4); color: var(--burgundy-deep, #440812); border: 2px solid var(--gold-light, #F4CF7E); display: grid; place-items: center; font-family: var(--font-display, 'Playfair Display', serif); font-weight: 800; font-size: 1.05rem; } .ds-brand-copy { display: flex; flex-direction: column; line-height: 1.12; } .ds-brand-copy strong { font-family: var(--font-display, 'Playfair Display', serif); font-size: 1.15rem; color: #FFFFFF; } .ds-brand-copy small { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--rose-champagne, #FCE6C4); font-weight: 600; } .ds-nav-capsule { display: flex; align-items: center; gap: 4px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 999px; padding: 4px; } .ds-nav-capsule a { font-size: 0.82rem; font-weight: 500; color: rgba(255, 248, 246, 0.9); padding: 6px 12px; border-radius: 999px; text-decoration: none; white-space: nowrap; transition: background-color 0.22s ease, color 0.22s ease; } .ds-nav-capsule a:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.12); } .ds-nav-capsule a.is-active { background: var(--rose-champagne, #FCE6C4); color: var(--burgundy-deep, #440812); font-weight: 700; } .ds-nav-capsule a:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 2px; } .ds-nav-actions { display: flex; align-items: center; gap: 8px; } .ds-lang-switch { display: inline-flex; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 999px; padding: 3px; } .ds-lang-btn { border: none; background: transparent; padding: 4px 9px; font-size: 0.74rem; font-weight: 700; color: rgba(255, 248, 246, 0.85); border-radius: 999px; cursor: pointer; transition: all 0.2s ease; } .ds-lang-btn.is-active { background: #FFFFFF; color: var(--burgundy-deep, #440812); } .ds-lang-btn:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 2px; } .ds-nav-call { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--rose-champagne, #FCE6C4); color: var(--burgundy-deep, #440812); font-size: 0.8rem; font-weight: 700; text-decoration: none; font-variant-numeric: tabular-nums; transition: background-color 0.2s ease, transform 0.2s ease; } .ds-nav-call:hover { background: #FFFFFF; transform: translateY(-1px); } .ds-nav-call:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 2px; }"
+    },
+    {
+      "name": "Celebration Theme Inquiry Card",
+      "kind": "custom",
+      "refersTo": "card-inquiry-dark",
+      "description": "Signature Velvet Oxblood inquiry panel with gilt-cream labels, arched dashed-gold preview emblem, and emerald WhatsApp conversion CTA.",
+      "html": "<aside class=\"ds-inquiry-card\"><div class=\"ds-inquiry-head\"><div class=\"ds-arch-badge\" aria-hidden=\"true\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2l2.4 4.8L20 8l-4 3.9.9 5.5L12 15l-4.9 2.4.9-5.5L4 8l5.6-1.2z\"/></svg></div><div><h3 class=\"ds-inquiry-title\">Direct Theme Inquiry</h3><p class=\"ds-inquiry-sub\">Wholesale rate quote directly from Mukesh Ji</p></div></div><div class=\"ds-inquiry-stack\"><label class=\"ds-dark-label\" for=\"ds-theme-note\">Theme Idea / Name on Cake</label><input id=\"ds-theme-note\" type=\"text\" class=\"ds-dark-input\" placeholder=\"e.g., Sagai Couple Cake &bull; 2 Kg Eggless\" /><button type=\"button\" class=\"ds-inquiry-wa\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/></svg><span>Send Theme Inquiry on WhatsApp</span></button><button type=\"button\" class=\"ds-inquiry-outline\">Copy Inquiry Summary</button></div></aside>",
+      "css": ".ds-inquiry-card { max-width: 390px; background: var(--burgundy-deep, #440812); color: var(--ink-on-dark, #FFF9F2); border-radius: 28px; padding: 24px; box-shadow: 0 24px 48px -18px rgba(38, 16, 21, 0.22); font-family: var(--font-sans, 'DM Sans', 'Noto Sans Devanagari', sans-serif); } .ds-inquiry-head { display: flex; align-items: center; gap: 14px; border-bottom: 1px solid rgba(244, 207, 126, 0.25); padding-bottom: 14px; margin-bottom: 16px; } .ds-arch-badge { width: 48px; height: 54px; border-radius: 24px 24px 10px 10px; border: 2px dashed rgba(212, 148, 42, 0.65); background: var(--burgundy, #6A101E); color: var(--gold-light, #F4CF7E); display: grid; place-items: center; flex-shrink: 0; } .ds-inquiry-title { font-family: var(--font-display, 'Playfair Display', serif); font-size: 1.5rem; color: var(--rose-champagne, #FCE6C4); line-height: 1.15; margin: 0 0 4px; } .ds-inquiry-sub { font-size: 0.84rem; color: var(--ink-on-dark-muted, #EED8C9); margin: 0; } .ds-inquiry-stack { display: grid; gap: 10px; } .ds-dark-label { font-size: 0.8rem; font-weight: 700; color: var(--gold-light, #F4CF7E); } .ds-dark-input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid transparent; background: rgba(255, 255, 255, 0.96); color: var(--ink-primary, #271014); font-size: 0.9rem; caret-color: var(--burgundy, #6A101E); transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-dark-input:focus { outline: none; border-color: var(--gold, #D4942A); box-shadow: 0 0 0 3px rgba(244, 207, 126, 0.25); } .ds-inquiry-wa { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 999px; border: none; background: var(--emerald, #13523B); color: #FFFFFF; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: background-color 0.22s ease, transform 0.22s ease; } .ds-inquiry-wa:hover { background: var(--emerald-deep, #0D3C2B); transform: translateY(-2px); } .ds-inquiry-wa:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; } .ds-inquiry-outline { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 999px; border: 1px solid rgba(255, 248, 246, 0.34); background: transparent; color: #FFF8F6; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: background-color 0.22s ease, border-color 0.22s ease; } .ds-inquiry-outline:hover { background: rgba(255, 248, 246, 0.12); border-color: #FFFFFF; } .ds-inquiry-outline:focus-visible { outline: 2px solid var(--gold, #D4942A); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Desi Shahi Mithas Stage",
+    "overview": "Shivani Cake World is built around the warmth of an Indian celebration patisserie in Chhatauni Colony, Motihari—where wedding mithai boxes, marigold torans, and freshly piped buttercream meet honest wholesale-rate retail service. Rich Sindoor Maroon and Velvet Oxblood hero stages anchor the top of every experience before spilling across scalloped alabaster waves into Rose Milk and pastel-tinted cake showcases.\n\nDensity stays generous and family-readable: wide `1220px` containers, cushioned pill actions, circular cake plinths, and sticky inquiry panels guide local households directly to WhatsApp or a one-tap call with owner Mukesh Ji (`+91 85211 66505`) without checkout friction. English and Hindi Devanagari operate as equal, first-class voices across every surface. The system explicitly rejects cold monochrome minimalism, sharp `0px` corporate grids, fabricated rupee menu pricing, and synthetic urgency timers or star ratings.",
+    "keyCharacteristics": [
+      "Velvet Sindoor Maroon (`#6A101E`) and Oxblood (`#440812`) stage headers paired with scalloped Alabaster (`#FFFDFB`) transitions",
+      "Paan Emerald (`#13523B`) dedicated exclusively to wholesale-rate trust, free Motihari delivery guarantees, and WhatsApp CTAs",
+      "Bilingual `Playfair Display` and `DM Sans` typography fortified with `Noto Sans Devanagari` parity",
+      "Confectionery silhouettes featuring pill capsules (`999px`), circular dashed-gold medallions, and arched theme frames (`160px 160px 22px 22px`)",
+      "Warm roasted cacao ink (`#271014`) replacing pure black across all text, borders, and diffuse shadows"
+    ],
+    "rules": [
+      {
+        "name": "The Warm Ink Rule",
+        "body": "Never use pure neutral `#000000` black or cool slate grays for text, borders, or shadows; base every dark ink and translucent border (`rgba(38, 16, 21, 0.1–0.2)`) in roasted cacao (`#271014`) so light surfaces stay creamy and cohesive.",
+        "section": "colors"
+      },
+      {
+        "name": "The Emerald Conversion Rule",
+        "body": "Reserve Paan Emerald (`#13523B`) strictly for wholesale-rate trust markers, free-delivery guarantees, and direct WhatsApp conversion CTAs, keeping celebratory browsing (maroon and marigold) visually distinct from immediate order actions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bilingual Script Parity Rule",
+        "body": "Include `'Noto Sans Devanagari'` immediately after both `'Playfair Display'` and `'DM Sans'` in every stack so Hindi Devanagari headings, wholesale slogans, and Motihari addresses never fall back to discordant system fonts.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Price-Free Alignment Rule",
+        "body": "Apply `font-variant-numeric: tabular-nums` to weight ranges, medallion rate labels, and phone helplines so numerals align evenly without fabricating rupee prices.",
+        "section": "typography"
+      },
+      {
+        "name": "The Scalloped Band Transition Rule",
+        "body": "Bridge dark maroon banners into light alabaster sections using the scalloped cream SVG wave rather than flat horizontal rules, echoing piped frosting edges across the page rhythm.",
+        "section": "layout"
+      },
+      {
+        "name": "The Tonal Rest, Shadow Lift Rule",
+        "body": "Let warm surface color shifts and `1px` cacao hairlines define standard resting cards, reserving `--shadow-lift` for sticky dark panels, overlapping celebration plates, and active hover elevation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Dashed Gold Halo Rule",
+        "body": "Frame circular cake medallions and arched theme cake previews with a dashed Marigold Gold outline (`rgba(212, 148, 42, 0.45–0.55)`) separated by clean white or maroon margins, recalling delicate piped cake rims without heavy metallic gradients.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do anchor all light surfaces in Alabaster (`#FFFDFB`) and Rose Milk (`#FDF6F0`) with Roasted Cacao Ink (`#271014`) so every page feels warm and bakery-fresh.",
+      "Do include `'Noto Sans Devanagari'` directly after `'Playfair Display'` and `'DM Sans'` in every font stack so bilingual `EN | हिं` switching stays optically balanced.",
+      "Do reserve Paan Emerald (`#13523B`) for WhatsApp conversion CTAs, the wholesale announcement ribbon, and Motihari delivery guarantees.",
+      "Do use `\"Wholesale Rate\"` labels and `tabular-nums` formatting for weights and phone numbers (`+91 85211 66505`), routing customers straight to Mukesh Ji.",
+      "Do frame featured cakes in `999px` pill actions, `138px` dashed-gold circular medallions, or `160px 160px 22px 22px` arched stage windows."
+    ],
+    "donts": [
+      "Don't invent rupee prices, crossed-out fake discounts, verified opening hours, or fabricated customer reviews/star ratings.",
+      "Don't use pure `#000000` blacks, cool slate grays, sharp `0px` boxy cards, or replace scalloped cream waves with harsh flat dividers.",
+      "Don't apply heavy saturated fills to standard catalog cards; keep menu card washes restricted to the six subtle pastel tints (`#F6EFEA`, `#FDF0F2`, `#FAF1F4`, `#FEF4E6`, `#E8F5EF`, `#F4EFFA`).",
+      "Don't omit the `EN | हिं` switcher in the header or the mobile sticky `Call Mukesh Ji` + `WhatsApp Order` bar below `768px`."
+    ]
+  }
+}

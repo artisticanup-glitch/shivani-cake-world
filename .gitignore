@@ -4,3 +4,7 @@ node_modules/
 .wrangler/
 .cloudflare/
 .env
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json

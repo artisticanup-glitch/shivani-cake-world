@@ -34,7 +34,7 @@ if (Test-Path $dist) {
 }
 New-Item -ItemType Directory -Force -Path (Join-Path $dist "assets") | Out-Null
 
-Copy-Item "index.html","menu.html","about.html","order.html","contact.html","styles.css","script.js" $dist -Force
+Copy-Item "index.html","menu.html","themes.html","about.html","order.html","contact.html","styles.css","script.js" $dist -Force
 Copy-Item "assets\*" (Join-Path $dist "assets") -Force
 
 Write-Host "==> Deploying to Cloudflare Pages (shivani-cake-world)..." -ForegroundColor Cyan
