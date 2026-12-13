@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cake Menu — Shivani Cake World, Motihari</title>
+  <meta name="description" content="Explore Birthday Cakes, Marriage Anniversary Cakes, Chocolate Truffle & Fruit Cakes at wholesale rates in Motihari with Free Home Delivery." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <div class="top-ribbon">
+    <span data-i18n="ribbon1">होलसेल रेट में खुदरा विक्रेता • Retail at Wholesale Rates</span>
+    <span class="ribbon-dot" aria-hidden="true"></span>
+    <span data-i18n="ribbon2">Free Home Delivery in Motihari</span>
+    <span class="ribbon-dot" aria-hidden="true"></span>
+    <a href="tel:+918521166505" data-i18n="ribbonPhone">Mukesh Ji: +91 85211 66505</a>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand-mark" aria-label="Shivani Cake World Home">
+        <div class="brand-emblem">SC</div>
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Shivani Cake World</span>
+          <span class="brand-sub" data-i18n="brandSub">Motihari • Bihar</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html" data-i18n="navHome">Home</a></li>
+        <li><a href="./menu.html" class="active" aria-current="page" data-i18n="navCollection">Cake Menu</a></li>
+        <li><a href="./about.html" data-i18n="navWhy">Wholesale Promise</a></li>
+        <li><a href="./order.html" data-i18n="navCustom">Custom Order</a></li>
+        <li><a href="./contact.html" data-i18n="navVisit">Visit Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिं</button>
+        </div>
+
+        <a href="tel:+918521166505" class="btn btn-rose btn-sm btn-call-desktop">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="navCall">Call 8521166505</span>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-drawer" id="navDrawer" aria-label="Mobile Navigation">
+    <a href="./index.html" class="drawer-link" data-i18n="navHome">Home</a>
+    <a href="./menu.html" class="drawer-link active" data-i18n="navCollection">Cake Menu</a>
+    <a href="./about.html" class="drawer-link" data-i18n="navWhy">Wholesale Promise</a>
+    <a href="./order.html" class="drawer-link" data-i18n="navCustom">Custom Order</a>
+    <a href="./contact.html" class="drawer-link" data-i18n="navVisit">Visit Us</a>
+    <a href="tel:+918521166505" class="btn btn-rose" data-i18n="navCall">Call 8521166505</a>
+  </nav>
+
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-body">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="./index.html" data-i18n="navHome">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="navCollection">Cake Menu</span>
+        </nav>
+        <h1 class="page-title" data-i18n="menuTitle">Signature Celebration Cakes</h1>
+        <p class="page-lead" data-i18n="menuSubtitle">
+          Choose your favourite style and weight below. Every cake is available in 100% eggless or classic sponge at direct wholesale rates.
+        </p>
+      </div>
+      <div class="hero-wave-wrap" aria-hidden="true">
+        <svg class="hero-wave-svg" viewBox="0 0 1440 70" preserveAspectRatio="none">
+          <path fill="#FFFDFB" d="M0,36 C120,68 240,6 360,36 C480,66 600,10 720,38 C840,66 960,12 1080,38 C1200,64 1320,10 1440,36 L1440,70 L0,70 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar reveal visible" role="tablist" aria-label="Cake Categories">
+          <button type="button" class="filter-pill active" data-filter="all" data-i18n="catAll">All Cakes</button>
+          <button type="button" class="filter-pill" data-filter="birthday" data-i18n="catBirthday">Birthday Specials</button>
+          <button type="button" class="filter-pill" data-filter="anniversary" data-i18n="catAnniversary">Marriage Anniversary</button>
+          <button type="button" class="filter-pill" data-filter="chocolate" data-i18n="catChocolate">Chocolate &amp; Truffle</button>
+          <button type="button" class="filter-pill" data-filter="fruit" data-i18n="catFruit">Fruit &amp; Cream</button>
+        </div>
+
+        <div class="cake-grid" id="cakeGrid">
+          <article class="cake-card reveal visible" data-category="birthday chocolate" data-tint="cocoa">
+            <div class="cake-img-wrap">
+              <img src="./assets/cake-black-forest.jpg" alt="Classic Black Forest Cherry Cake from Shivani Cake World" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeBestseller">Bestseller</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel1">Birthday • Classic</span>
+              <h2 class="cake-title" data-i18n="cake1Title">Royal Black Forest</h2>
+              <p class="cake-desc" data-i18n="cake1Desc">Soft chocolate sponge layered with airy whipped cream, juicy red cherries, and rich dark chocolate shavings.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip active" data-weight="500g">500g</button>
+                <button type="button" class="weight-chip" data-weight="1 Kg">1 Kg</button>
+                <button type="button" class="weight-chip" data-weight="2 Kg">2 Kg</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Royal Black Forest">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cake-card reveal visible" data-category="chocolate birthday anniversary" data-tint="cocoa">
+            <div class="cake-img-wrap">
+              <img src="./assets/cake-chocolate-truffle.jpg" alt="Belgian Dark Chocolate Truffle Hazelnut Cake" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeSignature">Rich Cocoa</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel2">Chocolate • Truffle</span>
+              <h2 class="cake-title" data-i18n="cake2Title">Dark Chocolate Truffle</h2>
+              <p class="cake-desc" data-i18n="cake2Desc">Velvety dark ganache over moist cocoa sponge, crowned with chocolate truffles and golden roasted hazelnuts.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip active" data-weight="500g">500g</button>
+                <button type="button" class="weight-chip" data-weight="1 Kg">1 Kg</button>
+                <button type="button" class="weight-chip" data-weight="2 Kg">2 Kg</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Dark Chocolate Truffle">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cake-card reveal visible" data-category="anniversary" data-tint="rose">
+            <div class="cake-img-wrap">
+              <img src="./assets/cake-anniversary.jpg" alt="Two-Tier Blush Rose Marriage Anniversary Cake" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeAnniversary">Anniversary</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel3">Marriage Anniversary • Tier</span>
+              <h2 class="cake-title" data-i18n="cake3Title">Blush Rose Anniversary</h2>
+              <p class="cake-desc" data-i18n="cake3Desc">Graceful multi-tier cream cake hand-piped with pastel buttercream roses, edible pearls, and subtle gold leaf.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip" data-weight="1 Kg">1 Kg</button>
+                <button type="button" class="weight-chip active" data-weight="2 Kg">2 Kg</button>
+                <button type="button" class="weight-chip" data-weight="3 Kg">3 Kg</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Blush Rose Anniversary">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cake-card reveal" data-category="fruit chocolate birthday" data-tint="berry">
+            <div class="cake-img-wrap">
+              <img src="./assets/cake-strawberry-drip.jpg" alt="Strawberry and Dark Chocolate Drip Celebration Cake" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeFresh">Fresh Berry</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel4">Fruit &amp; Drip • Party</span>
+              <h2 class="cake-title" data-i18n="cake4Title">Strawberry Choco Drip</h2>
+              <p class="cake-desc" data-i18n="cake4Desc">Silky vanilla cream frosted with glossy dark chocolate drip and topped generously with fresh berries.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip active" data-weight="500g">500g</button>
+                <button type="button" class="weight-chip" data-weight="1 Kg">1 Kg</button>
+                <button type="button" class="weight-chip" data-weight="2 Kg">2 Kg</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Strawberry Choco Drip">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cake-card reveal" data-category="birthday fruit" data-tint="mango">
+            <div class="cake-img-wrap">
+              <img src="./assets/cake-birthday-fruit.jpg" alt="Fresh Fruit & Vanilla Cream Birthday Celebration Cake" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeKids">Party Hit</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel5">Birthday • Fresh Fruit</span>
+              <h2 class="cake-title" data-i18n="cake5Title">Birthday Fruit Fiesta</h2>
+              <p class="cake-desc" data-i18n="cake5Desc">Light vanilla sponge with juicy seasonal fruit slices, smooth whipped frosting, and colourful celebration accents.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip active" data-weight="500g">500g</button>
+                <button type="button" class="weight-chip" data-weight="1 Kg">1 Kg</button>
+                <button type="button" class="weight-chip" data-weight="2 Kg">2 Kg</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Birthday Fruit Fiesta">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="cake-card reveal" data-category="anniversary birthday chocolate" data-tint="rose">
+            <div class="cake-img-wrap">
+              <img src="./assets/hero-cake.jpg" alt="Grand Celebration Two-Tier Custom Cake" loading="lazy" />
+              <span class="cake-badge" data-i18n="badgeCustom">Custom Made</span>
+              <span class="veg-mark" title="Eggless Available"></span>
+            </div>
+            <div class="cake-body">
+              <span class="cake-cat" data-i18n="catLabel6">Anniversary &amp; Grand Events</span>
+              <h2 class="cake-title" data-i18n="cake6Title">Grand Golden Celebration</h2>
+              <p class="cake-desc" data-i18n="cake6Desc">Signature two-tier showstopper with chocolate drip, berries, and custom name plaque for weddings &amp; milestones.</p>
+              <div class="weight-row" role="group" aria-label="Select weight">
+                <button type="button" class="weight-chip" data-weight="1.5 Kg">1.5 Kg</button>
+                <button type="button" class="weight-chip active" data-weight="2 Kg">2 Kg</button>
+                <button type="button" class="weight-chip" data-weight="3 Kg+">3 Kg+</button>
+              </div>
+              <div class="cake-footer">
+                <div class="wholesale-tag">
+                  <strong data-i18n="wholesaleLabel">Wholesale Rate</strong>
+                  <span data-i18n="freeDelSmall">+ Free Home Delivery</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm order-cake-btn" data-cake="Grand Golden Celebration">
+                  <span data-i18n="orderBtn">Order Now</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top-border" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <div class="brand-emblem">SC</div>
+            <div>
+              <div class="footer-brand">Shivani Cake World</div>
+              <div class="footer-brand-hindi">शिवानी केक वर्ल्ड • मोतिहारी</div>
+            </div>
+          </div>
+          <p class="footer-sub" data-i18n="footerTag">
+            होलसेल रेट में खुदरा विक्रेता — Birthday, Marriage Anniversary &amp; Celebration Cakes delivered fresh across Motihari.
+          </p>
+          <div class="footer-badges">
+            <span class="footer-badge" data-i18n="fBadge1">100% Eggless Available</span>
+            <span class="footer-badge" data-i18n="fBadge2">Free Home Delivery</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title" data-i18n="fColLinks">Quick Links</h2>
+          <ul class="footer-links">
+            <li><a href="./index.html" data-i18n="navHome">Home</a></li>
+            <li><a href="./menu.html" data-i18n="navCollection">Cake Menu</a></li>
+            <li><a href="./about.html" data-i18n="navWhy">Wholesale Promise</a></li>
+            <li><a href="./order.html" data-i18n="navCustom">Custom Order</a></li>
+            <li><a href="./contact.html" data-i18n="navVisit">Visit Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title" data-i18n="fColSpec">Specialties &amp; Zones</h2>
+          <ul class="footer-links">
+            <li><a href="./menu.html" data-i18n="fSpec1">Birthday Cakes (बर्थ डे केक)</a></li>
+            <li><a href="./menu.html" data-i18n="fSpec2">Marriage Anniversary Cakes</a></li>
+            <li><a href="./menu.html" data-i18n="fSpec3">Chocolate Truffle &amp; Black Forest</a></li>
+            <li><span data-i18n="fSpec4">Chhatauni Colony • Station Road • Meena Bazar • Balua Tal</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title" data-i18n="fColContact">Contact Mukesh Ji</h2>
+          <ul class="footer-contact-list">
+            <li>
+              <strong data-i18n="fOwner">Owner: Mukesh Ji (मुकेश जी)</strong>
+              <a href="tel:+918521166505">+91 85211 66505</a>
+            </li>
+            <li>
+              <strong data-i18n="fAddrTitle">Shop Address:</strong>
+              <span>छतौनी कॉलोनी, डॉ. जलालुदीन वाली गली में, वार्ड नं0-19, मोतिहारी, बिहार</span>
+            </li>
+          </ul>
+          <div class="footer-cta-row">
+            <a href="https://wa.me/918521166505" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm" data-i18n="mobWa">WhatsApp Order</a>
+            <a href="tel:+918521166505" class="btn btn-rose btn-sm" data-i18n="btnCallNow">Call 8521166505</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Shivani Cake World (शिवानी केक वर्ल्ड), Motihari, Bihar.</span>
+        <div class="footer-bottom-links">
+          <a href="./order.html" data-i18n="footerOrder">Custom Order</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Chhatauni+Colony+Motihari+Bihar" target="_blank" rel="noopener noreferrer" data-i18n="btnMaps">Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar">
+    <a href="tel:+918521166505" class="btn btn-primary">
+      <span data-i18n="mobCall">Call Mukesh Ji</span>
+    </a>
+    <a href="https://wa.me/918521166505?text=Namaste%20Mukesh%20Ji!%20I%20want%20to%20order%20a%20cake%20from%20Shivani%20Cake%20World." target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+      <span data-i18n="mobWa">WhatsApp Order</span>
+    </a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
