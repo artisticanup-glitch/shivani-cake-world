@@ -16,6 +16,7 @@
       navHome: 'Home',
       navCollection: 'Cake Menu',
       navThemes: 'Photo & Themes',
+      navGuide: 'Cake Guide',
       navWhy: 'Wholesale Promise',
       navCustom: 'Custom Order',
       navVisit: 'Visit Us',
@@ -208,7 +209,68 @@
       thStep2Desc: "Confirm flavour, 100% eggless sponge, and custom name writing at Shivani Cake World's direct wholesale rate.",
       thStep3Title: 'Free Delivery in Motihari',
       thStep3Desc: 'Your celebration cake is freshly frosted and delivered carefully to Chhatauni Colony or anywhere across Motihari at zero delivery fee.',
-      toastThemeCopied: 'Theme inquiry copied! Send or call Mukesh Ji on 8521166505.'
+      toastThemeCopied: 'Theme inquiry copied! Send or call Mukesh Ji on 8521166505.',
+      guidePageTitle: 'Serving Size, Flavour & Care Guide',
+      guidePageLead: "Quick weight-to-guest guide, 100% eggless sponge details, and Motihari delivery answers from Mukesh Ji's bakery.",
+      gdPortionTitle: 'Guest-to-Weight Portion Matrix',
+      gdPortionNote: 'Estimated bakery servings per cake weight (approx. standard celebration slices). Every weight is available at wholesale retail rates.',
+      gdColWeight: 'Weight',
+      gdColServings: 'Est. Servings',
+      gdColBestFor: 'Best For',
+      gdColAction: 'Customize',
+      gdOrderBtn: 'Order',
+      gdW1: '500g',
+      gdW2: '1 Kg',
+      gdW3: '1.5 Kg',
+      gdW4: '2 Kg',
+      gdW5: '3 Kg+',
+      gdS1: '~4–6 guests (est.)',
+      gdB1: 'Intimate family birthday or couple anniversary',
+      gdS2: '~8–12 guests (est.)',
+      gdB2: 'Home birthday party or small friend gathering',
+      gdS3: '~12–18 guests (est.)',
+      gdB3: 'Kids theme cake or edible family photo print',
+      gdS4: '~20–28 guests (est.)',
+      gdB4: 'Two-tier anniversary or Sagai celebration',
+      gdS5: '~30+ guests (est.)',
+      gdB5: 'Grand wedding reception, school or hall party',
+      gdTableWaBtn: 'Ask Portion Rate on WhatsApp',
+      gdIndexTitle: 'Jump to Section',
+      gdNav1: 'Portion Chart',
+      gdNav2: 'Flavours & Eggless',
+      gdNav3: 'Cake Care',
+      gdNav4: 'Delivery FAQ',
+      gdRailTitle: 'Direct Wholesale Quote',
+      gdRailSub: 'Share your guest count and celebration date with Mukesh Ji for a direct wholesale rate quote.',
+      gdLblGuests: 'Estimated Guests',
+      gdOpt1: '5–10 guests (500g – 1 Kg)',
+      gdOpt2: '12–18 guests (1.5 Kg)',
+      gdOpt3: '20–28 guests (2 Kg Two-Tier)',
+      gdOpt4: '30+ guests (3 Kg+ Multi-Tier)',
+      gdAreaPh: 'e.g., Chhatauni Colony, Station Road',
+      gdBtnSendWa: 'Send Custom Event Quote',
+      gdBtnCopy: 'Copy Quote Summary',
+      gdFlavourTitle: '100% Eggless & Flavour Guide',
+      gdFlavourSub: 'Every cake style in our menu — from Black Forest and Chocolate Truffle to multi-tier anniversary cakes — is available in both pure veg 100% eggless and classic sponge.',
+      gdEggTitle: '100% Pure Veg Eggless',
+      gdEggDesc: 'Soft, moist sponge baked without eggs — ideal for family pujas, elder celebrations, and mixed-guest birthday parties in Motihari.',
+      gdPopularTitle: 'Most Requested Flavours',
+      gdPopularDesc: 'Dark Chocolate Truffle & Black Forest for chocolate lovers; Fresh Pineapple, Strawberry Drip & Butterscotch Crunch for light crowd-pleasers.',
+      gdCareTitle: 'Freshness, Storage & Cutting Tips',
+      gdCareSub: "Keep your whipped cream frosting firm and neat in Bihar's warm weather with these simple storage steps:",
+      gdCare1: 'Keep boxed fresh-cream cakes refrigerated right after delivery until 15–20 minutes before cake cutting.',
+      gdCare2: 'During summer afternoons, place the cake box on a flat refrigerator shelf away from strong-smelling dishes.',
+      gdCare3: 'For multi-tier Sagai or Anniversary cakes, carry flat on the car floor or let our delivery rider handle doorstep placement.',
+      gdFaqTitle: 'Frequently Asked Questions',
+      faqQ1: 'What does "होलसेल रेट में खुदरा विक्रेता" (Retail at Wholesale Rates) mean?',
+      faqA1: 'You do not need a bulk shop order to get wholesale pricing. Even when you buy a single 500g birthday cake or a 1 Kg anniversary cake at Shivani Cake World, Mukesh Ji offers bakery-direct wholesale rates without showroom markups.',
+      faqQ2: 'Is Home Delivery really free across Motihari?',
+      faqA2: 'Yes — Free Home Delivery is available across Chhatauni Colony, Chhatauni Chowk, Station Road, Meena Bazar, Balua Tal, Chandmari, and nearby Motihari areas. Call 8521166505 to confirm delivery timing for your exact lane.',
+      faqQ3: 'How early should I order custom Photo, Cartoon, or Multi-Tier cakes?',
+      faqA3: 'Standard Birthday and Anniversary cakes are available for same-day dispatch. For custom Edible Photo Print cakes, Kids Cartoon themes, or 2 Kg+ Multi-Tier wedding cakes, messaging Mukesh Ji on WhatsApp 1–2 days earlier gives the best design finish.',
+      faqQ4: 'Can you write names in Hindi or English on the cake?',
+      faqA4: 'Yes! Simply type the exact spelling in English or Hindi on our Custom Order page or send it in WhatsApp, and we pipe it neatly on the cake plaque.',
+      toastGuideCopied: 'Quote summary copied! Send or call Mukesh Ji on 8521166505.'
     },
     hi: {
       ribbon1: 'होलसेल रेट में खुदरा विक्रेता • सीधा थोक दाम पर',
@@ -219,6 +281,7 @@
       navHome: 'होम',
       navCollection: 'केक मेन्यू',
       navThemes: 'फ़ोटो व थीम केक',
+      navGuide: 'केक गाइड व FAQ',
       navWhy: 'होलसेल रेट',
       navCustom: 'कस्टम ऑर्डर',
       navVisit: 'दुकान का पता',
@@ -411,7 +474,68 @@
       thStep2Desc: 'शिवानी केक वर्ल्ड के सीधे होलसेल दाम पर फ्लेवर, 100% एगलेस स्पंज और नाम लेखन पक्का करें।',
       thStep3Title: 'मोतिहारी में फ्री डिलीवरी',
       thStep3Desc: 'छतौनी कॉलोनी और पूरे मोतिहारी में बिना किसी अतिरिक्त डिलीवरी शुल्क के ताज़ा केक प्राप्त करें।',
-      toastThemeCopied: 'थीम इंक्वायरी कॉपी हो गई! 8521166505 पर भेजें या कॉल करें।'
+      toastThemeCopied: 'थीम इंक्वायरी कॉपी हो गई! 8521166505 पर भेजें या कॉल करें।',
+      guidePageTitle: 'केक वज़न, फ्लेवर और केयर गाइड',
+      guidePageLead: 'मेहमानों के हिसाब से सही वज़न, 100% एगलेस स्पंज और मोतिहारी डिलीवरी से जुड़े सभी सवालों के जवाब।',
+      gdPortionTitle: 'मेहमानों के अनुसार केक वज़न चार्ट',
+      gdPortionNote: 'अनुमानित सर्विंग संख्या (सामान्य सेलिब्रेशन स्लाइस के आधार पर)। हर वज़न सीधे होलसेल रेट पर उपलब्ध है।',
+      gdColWeight: 'वज़न',
+      gdColServings: 'अनुमानित मेहमान',
+      gdColBestFor: 'किस अवसर के लिए',
+      gdColAction: 'कस्टमाइज़',
+      gdOrderBtn: 'ऑर्डर करें',
+      gdW1: '500 ग्राम',
+      gdW2: '1 किग्रा',
+      gdW3: '1.5 किग्रा',
+      gdW4: '2 किग्रा',
+      gdW5: '3 किग्रा+',
+      gdS1: '~4–6 लोग (अनुमानित)',
+      gdB1: 'परिवार का छोटा जन्मदिन या एनिवर्सरी',
+      gdS2: '~8–12 लोग (अनुमानित)',
+      gdB2: 'घर की बर्थडे पार्टी या दोस्तों की गेट-टुगेदर',
+      gdS3: '~12–18 लोग (अनुमानित)',
+      gdB3: 'किड्स थीम केक या फ़ोटो प्रिंट केक',
+      gdS4: '~20–28 लोग (अनुमानित)',
+      gdB4: 'टू-टियर एनिवर्सरी या सगाई समारोह',
+      gdS5: '~30+ लोग (अनुमानित)',
+      gdB5: 'शादी रिसेप्शन, स्कूल या बड़ी पार्टी',
+      gdTableWaBtn: 'व्हाट्सएप पर रेट पूछें',
+      gdIndexTitle: 'सेक्शन चुनें',
+      gdNav1: 'वज़न चार्ट',
+      gdNav2: 'फ्लेवर व एगलेस',
+      gdNav3: 'केक केयर',
+      gdNav4: 'डिलीवरी FAQ',
+      gdRailTitle: 'सीधा होलसेल कोटेशन',
+      gdRailSub: 'मेहमानों की संख्या और तारीख बताएं — मुकेश जी से सीधा होलसेल रेट जानें।',
+      gdLblGuests: 'अनुमानित मेहमान',
+      gdOpt1: '5–10 मेहमान (500 ग्राम – 1 किग्रा)',
+      gdOpt2: '12–18 मेहमान (1.5 किग्रा)',
+      gdOpt3: '20–28 मेहमान (2 किग्रा टू-टियर)',
+      gdOpt4: '30+ मेहमान (3 किग्रा+ मल्टी-टियर)',
+      gdAreaPh: 'जैसे: छतौनी कॉलोनी, स्टेशन रोड',
+      gdBtnSendWa: 'इवेंट कोटेशन WhatsApp करें',
+      gdBtnCopy: 'विवरण कॉपी करें',
+      gdFlavourTitle: '100% एगलेस और फ्लेवर गाइड',
+      gdFlavourSub: 'हमारे मेन्यू का हर केक — ब्लैक फ़ॉरेस्ट और चॉकलेट ट्रफल से लेकर मल्टी-टियर एनिवर्सरी केक तक — शुद्ध शाकाहारी 100% एगलेस और क्लासिक दोनों में उपलब्ध है।',
+      gdEggTitle: '100% शुद्ध शाकाहारी एगलेस',
+      gdEggDesc: 'बिना अंडे के मुलायम और ताज़ा स्पंज — पूजा, बुज़ुर्गों और पारिवारिक समारोहों के लिए मोतिहारी में सबसे पसंदीदा।',
+      gdPopularTitle: 'सबसे लोकप्रिय फ्लेवर',
+      gdPopularDesc: 'चॉकलेट पसंद करने वालों के लिए डार्क चॉकलेट ट्रफल व ब्लैक फ़ॉरेस्ट; हल्के व ताज़गी भरे स्वाद के लिए पाइनएप्पल, स्ट्रॉबेरी और बटरस्कॉच।',
+      gdCareTitle: 'ताज़गी, स्टोरेज और कटिंग टिप्स',
+      gdCareSub: 'बिहार के मौसम में व्हिप्ड क्रीम केक को ताज़ा और सुंदर बनाए रखने के आसान तरीके:',
+      gdCare1: 'डिलीवरी के तुरंत बाद केक बॉक्स को फ्रिज में रखें और काटने से 15–20 मिनट पहले निकालें।',
+      gdCare2: 'गर्मी के दिनों में केक को फ्रिज की समतल शेल्फ पर तेज़ गंध वाले भोजन से दूर रखें।',
+      gdCare3: 'सगाई या एनिवर्सरी के मल्टी-टियर केक को समतल सतह पर ले जाएं या हमारी होम डिलीवरी सेवा का उपयोग करें।',
+      gdFaqTitle: 'अक्सर पूछे जाने वाले प्रश्न (FAQ)',
+      faqQ1: '"होलसेल रेट में खुदरा विक्रेता" का क्या मतलब है?',
+      faqA1: 'आपको थोक रेट पाने के लिए बहुत बड़ा ऑर्डर देने की ज़रूरत नहीं है। शिवानी केक वर्ल्ड में 500 ग्राम का एक बर्थडे केक या 1 किलो का एनिवर्सरी केक लेने पर भी आपको सीधा होलसेल दाम मिलता है।',
+      faqQ2: 'क्या पूरे मोतिहारी में होम डिलीवरी सच में फ्री है?',
+      faqA2: 'हाँ — छतौनी कॉलोनी, छतौनी चौक, स्टेशन रोड, मीना बाज़ार, बलुआ ताल, चांदमारी और आसपास के क्षेत्रों में फ्री होम डिलीवरी उपलब्ध है। समय पक्का करने के लिए 8521166505 पर कॉल करें।',
+      faqQ3: 'फ़ोटो केक, कार्टून थीम या मल्टी-टियर केक कितने दिन पहले बुक करें?',
+      faqA3: 'सामान्य बर्थडे व एनिवर्सरी केक उसी दिन डिलीवरी के लिए तैयार रहते हैं। कस्टम फ़ोटो प्रिंट, किड्स कार्टून थीम या 2 किलो+ मल्टी-टियर केक के लिए 1–2 दिन पहले मुकेश जी को व्हाट्सएप करना सबसे अच्छा रहता है।',
+      faqQ4: 'क्या केक पर नाम हिंदी या अंग्रेज़ी में लिखवा सकते हैं?',
+      faqA4: 'जी हाँ! हमारे कस्टम ऑर्डर पेज पर या व्हाट्सएप मैसेज में हिंदी या अंग्रेज़ी में सही स्पेलिंग भेज दें — हम केक पर साफ़-सुथरा नाम लिख देंगे।',
+      toastGuideCopied: 'कोटेशन विवरण कॉपी हो गया! 8521166505 पर भेजें या कॉल करें।'
     }
   };
 
@@ -502,6 +626,11 @@
     document.querySelectorAll('[data-i18n-html]').forEach((el) => {
       const key = el.getAttribute('data-i18n-html');
       if (dict[key]) el.innerHTML = dict[key];
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (dict[key]) el.setAttribute('placeholder', dict[key]);
     });
 
     langButtons.forEach((btn) => {
@@ -887,6 +1016,142 @@
     }
 
     renderActiveTheme(false);
+  }
+
+  // Serving Size, Flavour & Care Guide (guide.html)
+  const faqTriggers = document.querySelectorAll('.faq-trigger');
+  if (faqTriggers.length) {
+    faqTriggers.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        const targetId = btn.getAttribute('aria-controls');
+        const panel = targetId ? document.getElementById(targetId) : null;
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        if (panel) panel.hidden = isOpen;
+      });
+    });
+  }
+
+  const sendGuideWaBtn = document.getElementById('sendGuideWaBtn');
+  const sendGuideRailWaBtn = document.getElementById('sendGuideRailWaBtn');
+  if (sendGuideWaBtn || sendGuideRailWaBtn) {
+    const guideGuestSelect = document.getElementById('guideGuestSelect');
+    const guideEventDate = document.getElementById('guideEventDate');
+    const guideAreaInput = document.getElementById('guideAreaInput');
+    const guideLiveStatus = document.getElementById('guideLiveStatus');
+    const copyGuideBtn = document.getElementById('copyGuideBtn');
+
+    function buildGuideQuoteText() {
+      const guests = guideGuestSelect ? guideGuestSelect.value : '12–18 guests (1.5 Kg)';
+      const eventDate = guideEventDate && guideEventDate.value ? guideEventDate.value : 'Flexible / Discuss on WhatsApp';
+      const area = guideAreaInput && guideAreaInput.value.trim() ? guideAreaInput.value.trim() : 'Motihari';
+
+      return [
+        'Namaste Mukesh Ji (Shivani Cake World, Motihari)!',
+        'Please share a Wholesale Rate quote for our celebration:',
+        `• Estimated Guests / Weight: ${guests}`,
+        `• Event Date: ${eventDate}`,
+        `• Delivery Area (Free Home Delivery): ${area}`,
+        '• Please share flavour & 100% eggless options.'
+      ].join('\n');
+    }
+
+    function syncGuideWaHref() {
+      const url = `https://wa.me/${PHONE_RAW}?text=${encodeURIComponent(buildGuideQuoteText())}`;
+      if (sendGuideWaBtn) sendGuideWaBtn.setAttribute('href', url);
+      if (sendGuideRailWaBtn) sendGuideRailWaBtn.setAttribute('href', url);
+    }
+
+    if (guideEventDate) {
+      const todayISO = new Date().toISOString().split('T')[0];
+      guideEventDate.setAttribute('min', todayISO);
+    }
+
+    const portionRows = document.querySelectorAll('.portion-table tbody tr[data-quote-val]');
+    portionRows.forEach((row) => {
+      row.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        portionRows.forEach((r) => r.classList.remove('is-selected'));
+        row.classList.add('is-selected');
+        const quoteVal = row.getAttribute('data-quote-val');
+        if (guideGuestSelect && quoteVal) {
+          guideGuestSelect.value = quoteVal;
+          syncGuideWaHref();
+        }
+      });
+    });
+
+    const guideIndexLinks = document.querySelectorAll('.guide-index-links a');
+    if (guideIndexLinks.length) {
+      function setActiveIndexLink(id) {
+        guideIndexLinks.forEach((link) => {
+          link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
+        });
+      }
+
+      guideIndexLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          const id = (link.getAttribute('href') || '').replace('#', '');
+          if (id) setActiveIndexLink(id);
+        });
+      });
+
+      const guideSections = ['guidePortions', 'guideFlavours', 'guideCare', 'guideFaq']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && guideSections.length) {
+        const idxObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) setActiveIndexLink(entry.target.id);
+            });
+          },
+          { rootMargin: '-25% 0px -60% 0px', threshold: 0.05 }
+        );
+        guideSections.forEach((sec) => idxObserver.observe(sec));
+      }
+    }
+
+    [guideGuestSelect, guideEventDate, guideAreaInput].forEach((el) => {
+      if (el) {
+        el.addEventListener('input', syncGuideWaHref);
+        el.addEventListener('change', syncGuideWaHref);
+      }
+    });
+
+    function onGuideWaClick() {
+      syncGuideWaHref();
+      if (guideLiveStatus) {
+        guideLiveStatus.textContent = currentLang === 'hi'
+          ? 'व्हाट्सएप कोटेशन तैयार है (मुकेश जी: 8521166505)'
+          : 'WhatsApp quote ready for Mukesh Ji (8521166505)';
+      }
+      showToast(currentLang === 'hi' ? 'व्हाट्सएप कोटेशन खुल रहा है...' : 'Opening WhatsApp quote for Mukesh Ji...');
+    }
+
+    if (sendGuideWaBtn) sendGuideWaBtn.addEventListener('click', onGuideWaClick);
+    if (sendGuideRailWaBtn) sendGuideRailWaBtn.addEventListener('click', onGuideWaClick);
+
+    if (copyGuideBtn) {
+      copyGuideBtn.addEventListener('click', async () => {
+        const text = buildGuideQuoteText();
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(TRANSLATIONS[currentLang].toastGuideCopied);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          showToast(TRANSLATIONS[currentLang].toastGuideCopied);
+        }
+      });
+    }
+
+    syncGuideWaHref();
   }
 
   // Smooth Scroll Reveals

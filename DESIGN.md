@@ -267,6 +267,11 @@ The signature showcase components uniting traditional Indian archway geometry wi
 - **Stage & Arch Preview:** Asymmetric `1.08fr 0.92fr` workspace pairing a Rose Milk panel (`28px` radius) and arched cake frame (`160px 160px 22px 22px`, `3px dashed` gold border) with a Velvet Oxblood (`#440812`) Direct Theme Inquiry card. Switching tabs triggers a `0.32s` image fade/scale transition (`opacity: 0.45`, `scale(1.03)` while swapping) and updates live WhatsApp payloads.
 - **Circular Plinth Medallions:** `138px` circular cake frames wrapped in a `4px` `#FFFFFF` border and `2px dashed` marigold outline (`4px` offset), hovering up `-5px` with `0.6s` image zoom (`scale(1.07)`).
 
+### Guest-to-Weight Guide & Sticky Quote Rail
+Editorial planning components introduced for `guide.html` (`seed:f040f45af9419a39`) keeping portion reference and direct WhatsApp quoting visible side by side.
+- **Guide Split & Rail (`.guide-layout`, `.guide-quote-rail`, `.guide-rail-card`):** Asymmetric `1.24fr 0.76fr` desktop grid pairing `.guide-portions-panel` and prose sections (`65ch` paragraph/list measure inside full-column card alignment) with a sticky (`top: 94px`) right rail containing `.guide-index-nav` (`2x2` section-jump pill grid with active Sindoor Maroon highlight) and `.guide-rail-card` (`#440812` Velvet Oxblood quote form). Collapses at `1024px` to single-column flow (`order: 1` portions, `order: 2` quote rail, `order: 3` deep reading).
+- **Portion Matrix (`.portion-table`) & FAQ Accordion (`.faq-list`):** `500g`–`3 Kg+` table with Sindoor Maroon header, `tabular-nums` servings, Rose Milk selected row tint, direct `./order.html?weight=` links, and mobile CSS-grid row layout preserving all four columns (`Weight`, `Est. Servings`, `Best For`, `Customize`) cleanly at `390px`. Pure-HTML/JS `.faq-list` uses `aria-expanded` / `hidden` triggers with rotating maroon chevrons.
+
 ## Do's and Don'ts
 
 ### Do:

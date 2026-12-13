@@ -110,6 +110,25 @@ img {
 a {
   color: inherit;
   text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-rose-milk);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(106, 16, 30, 0.35);
+  border-radius: 999px;
+  border: 2px solid var(--bg-rose-milk);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burgundy);
 }
 
 button, input, select, textarea {
@@ -238,10 +257,10 @@ button, input, select, textarea {
 
 .nav-links a {
   display: inline-block;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 500;
   color: rgba(255, 248, 246, 0.9);
-  padding: 7px 13px;
+  padding: 6px 11px;
   border-radius: 999px;
   white-space: nowrap;
   transition: background-color 0.22s ease, color 0.22s ease;
@@ -1791,6 +1810,375 @@ button, input, select, textarea {
 }
 
 /* ==========================================================================
+   Serving Size, Flavour & Care Guide Page (guide.html)
+   ========================================================================== */
+.guide-hero-compact {
+  padding: 12px 0 0;
+}
+
+.guide-hero-compact .page-banner-body {
+  padding-bottom: 18px;
+}
+
+.guide-hero-compact .page-title {
+  font-size: clamp(2.1rem, 3.6vw, 3rem);
+  margin-bottom: 4px;
+}
+
+.guide-hero-compact .page-lead {
+  font-size: 0.92rem;
+}
+
+.guide-hero-compact .hero-wave-wrap {
+  margin-top: -10px;
+}
+
+.guide-hero-compact .hero-wave-svg {
+  height: 24px;
+}
+
+.guide-section {
+  padding: 16px 0 72px;
+  background: var(--bg-canvas);
+}
+
+.guide-layout {
+  display: grid;
+  grid-template-columns: 1.24fr 0.76fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.guide-portions-panel {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.guide-deep-content {
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+  display: grid;
+  gap: 32px;
+}
+
+.guide-quote-rail {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-width: 0;
+  position: sticky;
+  top: 94px;
+  display: grid;
+  gap: 18px;
+}
+
+.guide-panel-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.guide-panel-note {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  margin-bottom: 10px;
+}
+
+.portion-table-wrap {
+  padding: 8px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.portion-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.88rem;
+}
+
+.portion-table th {
+  background: var(--burgundy);
+  color: #FFF9F2;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 10px 12px;
+}
+
+.portion-table th:first-child {
+  border-radius: 10px 0 0 0;
+}
+
+.portion-table th:last-child {
+  border-radius: 0 10px 0 0;
+}
+
+.portion-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+  color: var(--ink-primary);
+  vertical-align: middle;
+}
+
+.portion-table tbody tr {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.portion-table tbody tr.is-selected td {
+  background: var(--bg-rose-milk);
+}
+
+.portion-table tr:last-child td {
+  border-bottom: none;
+}
+
+.guide-portions-cta {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.portion-weight {
+  font-weight: 700;
+  color: var(--burgundy);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.portion-servings {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.portion-order-link {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--tint-mint);
+  color: var(--emerald);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid rgba(19, 82, 59, 0.2);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.portion-order-link:hover {
+  background: var(--emerald);
+  color: #FFFFFF;
+}
+
+.guide-block {
+  padding-top: 24px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.guide-block h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-bottom: 10px;
+}
+
+.guide-block > p {
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 16px;
+  max-width: 65ch;
+}
+
+.guide-block .check-list {
+  max-width: 65ch;
+}
+
+.flavour-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.flavour-compare-box {
+  background: var(--bg-rose-milk);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.flavour-compare-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--burgundy);
+  margin-bottom: 8px;
+}
+
+.flavour-compare-box p {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.faq-list {
+  display: grid;
+  padding: 8px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: #FFFFFF;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-q {
+  margin: 0;
+}
+
+.faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px 20px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  transition: background-color 0.2s ease;
+}
+
+.faq-trigger:hover {
+  background: var(--bg-rose-milk);
+}
+
+.faq-chevron {
+  flex-shrink: 0;
+  color: var(--burgundy);
+  transition: transform 0.25s ease;
+}
+
+.faq-trigger[aria-expanded="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 20px 18px;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+  max-width: 65ch;
+}
+
+.faq-answer[hidden] {
+  display: none;
+}
+
+.guide-index-nav {
+  background: var(--bg-rose-milk);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.guide-index-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-bottom: 10px;
+}
+
+.guide-index-links {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.guide-index-links a {
+  display: block;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 6px 8px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  color: var(--burgundy);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.guide-index-links a:hover,
+.guide-index-links a.is-active {
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+  color: #FFFFFF;
+}
+
+.guide-rail-card {
+  background: var(--burgundy-deep);
+  color: var(--ink-on-dark);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--shadow-lift);
+}
+
+.guide-rail-card .theme-live-status {
+  display: block;
+  margin-top: 8px;
+  color: var(--gold-light);
+}
+
+.guide-rail-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--rose-champagne);
+  margin-bottom: 4px;
+}
+
+.guide-rail-card > p {
+  font-size: 0.84rem;
+  color: var(--ink-on-dark-muted);
+  margin-bottom: 14px;
+}
+
+.guide-rail-card label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  margin-bottom: 4px;
+}
+
+.guide-rail-card .form-control {
+  background: rgba(255, 255, 255, 0.96);
+  border-color: transparent;
+  padding: 9px 12px;
+  font-size: 0.88rem;
+}
+
+/* ==========================================================================
    Proper Multi-Column Desi Footer & Mobile Sticky Bar
    ========================================================================== */
 .site-footer {
@@ -2018,8 +2406,28 @@ button, input, select, textarea {
   .visit-grid,
   .info-split-grid,
   .theme-stage-grid,
-  .theme-steps-grid {
+  .theme-steps-grid,
+  .guide-layout {
     grid-template-columns: 1fr;
+  }
+
+  .guide-portions-panel {
+    grid-column: 1;
+    grid-row: auto;
+    order: 1;
+  }
+
+  .guide-quote-rail {
+    grid-column: 1;
+    grid-row: auto;
+    position: static;
+    order: 2;
+  }
+
+  .guide-deep-content {
+    grid-column: 1;
+    grid-row: auto;
+    order: 3;
   }
 
   .builder-preview-card {
@@ -2027,7 +2435,7 @@ button, input, select, textarea {
   }
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 1140px) {
   .nav-links,
   .nav-actions .btn-call-desktop {
     display: none;
@@ -2138,8 +2546,152 @@ button, input, select, textarea {
   .pastel-tiles-grid,
   .craft-bridge,
   .theme-form-row,
-  .theme-medallion-strip {
+  .theme-medallion-strip,
+  .flavour-compare-grid {
     grid-template-columns: 1fr;
+  }
+
+  .guide-hero-compact {
+    padding: 8px 0 0;
+  }
+
+  .guide-hero-compact .breadcrumb {
+    margin-bottom: 4px;
+    font-size: 0.78rem;
+  }
+
+  .guide-hero-compact .page-banner-body {
+    padding-bottom: 14px;
+  }
+
+  .guide-hero-compact .page-title {
+    font-size: 1.8rem;
+  }
+
+  .guide-hero-compact .page-lead {
+    font-size: 0.8rem;
+    line-height: 1.38;
+  }
+
+  .guide-section {
+    padding: 8px 0 48px;
+  }
+
+  .guide-portions-panel {
+    padding: 0;
+  }
+
+  .guide-panel-title {
+    font-size: 1.3rem;
+    margin-bottom: 2px;
+  }
+
+  .guide-panel-note {
+    font-size: 0.8rem;
+    margin-bottom: 6px;
+    line-height: 1.38;
+  }
+
+  .portion-table-wrap {
+    padding: 4px;
+  }
+
+  .portion-table,
+  .portion-table thead,
+  .portion-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .portion-table thead tr {
+    display: grid;
+    grid-template-columns: 56px 1fr auto;
+    align-items: center;
+    background: var(--burgundy);
+    border-radius: 8px 8px 0 0;
+  }
+
+  .portion-table th {
+    background: transparent;
+    padding: 6px 8px;
+    font-size: 0.7rem;
+  }
+
+  .portion-table th:nth-child(3) {
+    display: none;
+  }
+
+  .portion-table tbody tr {
+    display: grid;
+    grid-template-columns: 54px 1fr auto;
+    grid-template-areas:
+      "weight servings action"
+      "weight best action";
+    align-items: center;
+    column-gap: 8px;
+    row-gap: 0;
+    padding: 4px 8px;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .portion-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .portion-table tbody td {
+    border-bottom: none;
+    padding: 0;
+    font-size: 0.78rem;
+  }
+
+  .portion-table tbody td.portion-weight {
+    grid-area: weight;
+  }
+
+  .portion-table tbody td.portion-servings {
+    grid-area: servings;
+  }
+
+  .portion-table tbody td.portion-best {
+    grid-area: best;
+    font-size: 0.71rem;
+    line-height: 1.25;
+    color: var(--ink-secondary);
+  }
+
+  .portion-table tbody td:last-child {
+    grid-area: action;
+  }
+
+  .portion-order-link {
+    padding: 4px 10px;
+    font-size: 0.74rem;
+  }
+
+  .guide-hero-compact .page-title {
+    font-size: 1.66rem;
+  }
+
+  .guide-panel-title {
+    font-size: 1.24rem;
+  }
+
+  .guide-panel-note {
+    font-size: 0.76rem;
+    margin-bottom: 5px;
+    line-height: 1.32;
+  }
+
+  .guide-portions-cta {
+    margin-top: 8px;
+  }
+
+  .guide-index-nav {
+    display: none;
+  }
+
+  .guide-rail-card {
+    padding: 16px;
   }
 
   .mobile-sticky-bar {
@@ -2189,7 +2741,7 @@ button, input, select, textarea {
   }
 }
 
-@media (min-width: 1061px) {
+@media (min-width: 1141px) {
   .nav-drawer {
     display: none !important;
   }
